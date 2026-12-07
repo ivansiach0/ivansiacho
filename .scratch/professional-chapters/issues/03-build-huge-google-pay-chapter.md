@@ -12,7 +12,11 @@ environment, with accessible scroll-linked background behavior and verification.
 **Blocked by:** 01 — Build the CrowdComfort via VanHack chapter; its shared
 presentation must be available in the current main base before implementation.
 
-**Status:** ready-for-agent
+**Status:** in-progress
+
+**Branch:** `feat/professional-chapters-03-huge-google-pay`
+
+**Review baseline:** `55538a5b96f31d461c5a2794ae5d801d3d6672dc` (current `origin/main`, including merged PR #4).
 
 - [ ] Place the chapter after the delivered CrowdComfort periods in reverse chronological order, outside the bounded Opening stage, with text in normal document flow.
 - [ ] Display Huge / Google Pay, Web Engineer, Jan 2018 – Dec 2019, the exact approved introduction, and all three approved contributions.
