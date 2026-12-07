@@ -26,3 +26,6 @@ horizontal overflow. This was an evidence defect; the rendered content remained
 available. No additional missing, incorrect, or out-of-scope behavior was found.
 
 Findings: 1 (P2), resolved. Unresolved: 0.
+
+The Spec reviewer independently rechecked `4d9125b` and confirmed the P2 resolved.
+Final totals: Standards 0; Spec 1 P2 resolved, 0 unresolved.

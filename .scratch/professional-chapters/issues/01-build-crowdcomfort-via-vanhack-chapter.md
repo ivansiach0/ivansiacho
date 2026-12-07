@@ -12,7 +12,7 @@ Establish the focused chapter presentation that the next two tickets will reuse.
 
 **Blocked by:** None (can start immediately).
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** `feat/professional-chapters-01-crowdcomfort-via-vanhack`
 
@@ -33,7 +33,7 @@ Establish the focused chapter presentation that the next two tickets will reuse.
 - [x] Verify rendered entry/middle/exit states, reverse scroll, desktop, 320px and typical mobile, short landscape, 200% text, static alternatives, contact/focus, image failure, and lifecycle cleanup; record evidence and environment limitations.
 - [x] TypeScript checking and the production build pass, and the served build is smoke-tested at the agreed browser boundary.
 - [x] Standards and Spec reviews are completed against a recorded fixed-point commit, with actionable findings resolved for this ticket's delivery subset.
-- [ ] Publish the implementation through its own branch and PR against main, recording the URL locally without automatically merging.
+- [x] Publish the implementation through its own branch and PR against main, recording the URL locally without automatically merging.
 
 ## Comments
 
@@ -48,4 +48,6 @@ recreated client interfaces, navigation, CV downloads, and deployment remain out
 of scope.
 
 Implementation and browser evidence: [verification](../verification-01.md).
-Two-axis review: [review](../review-01.md). Local acceptance is complete; remote publication is pending.
+Two-axis review: [review](../review-01.md). Local acceptance and remote publication are complete. PR remains open as a draft; no merge was performed.
+
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/3
