@@ -12,7 +12,7 @@ environment, with accessible scroll-linked background behavior and verification.
 **Blocked by:** 01 — Build the CrowdComfort via VanHack chapter; its shared
 presentation must be available in the current main base before implementation.
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** `feat/professional-chapters-03-huge-google-pay`
 
@@ -32,7 +32,7 @@ presentation must be available in the current main base before implementation.
 - [x] Verify this chapter and the complete delivered sequence on desktop, 320px and typical mobile, short landscape, and 200% text; include reverse scroll, static alternatives, preference changes, image failure, and lifecycle checks with recorded limits.
 - [x] TypeScript and the production build pass, with a smoke check of the served build.
 - [x] Complete Standards and Spec reviews against the recorded base and resolve actionable findings for this ticket's delivery subset.
-- [ ] Publish this ticket through its own branch and PR against main, recording the URL locally without automatically merging.
+- [x] Publish this ticket through its own branch and PR against main, recording the URL locally without automatically merging.
 
 ## Comments
 
@@ -46,4 +46,6 @@ interfaces, navigation, CV downloads, and deployment remain separate features.
 
 Implementation evidence: [verification](../verification-03.md).
 Independent Standards and Spec reviews: [review](../review-03.md), both 0 findings.
-Local acceptance is complete; remote publication is pending.
+Local acceptance and remote publication are complete. The PR remains open as a draft; no merge was performed.
+
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/5
