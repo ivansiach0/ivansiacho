@@ -38,6 +38,9 @@ and a separately served Vite production build. Evidence: [screenshots](evidence/
 - `npm run typecheck` and `npm run build` passed; served production page smoke
   test confirmed artwork, content, keyboard skip, contact focus, and scrolling.
 - Temporary QA controls and preference override were removed before the build.
+- Review caught an unusable blank desktop full-page enlargement capture;
+  replaced `text-200.jpg` with a settled viewport capture of enlarged chapter
+  text. Mobile full-page evidence was independently confirmed readable.
 
 ## Contrast reasoning
 
