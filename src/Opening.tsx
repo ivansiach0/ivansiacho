@@ -74,6 +74,20 @@ export function Opening() {
           technologies={['React', 'TypeScript', 'MUI', 'MobX', 'Python / Flask']}
           artwork="/images/building-operations.webp"
         />
+        <ProfessionalChapter
+          id="huge-google-pay"
+          company="Huge / Google Pay"
+          role="Web Engineer"
+          period="Jan 2018 – Dec 2019"
+          introduction="Building the multi-country Google Pay marketing website as a Web Engineer at Huge."
+          contributions={[
+            'Built the website with Python, Flask, ES6, and Jinja templating on a static site generator.',
+            'Developed reusable UI components configurable for country-specific content and branding.',
+            'Implemented styling with Sass and BEM methodology.',
+          ]}
+          technologies={['JavaScript ES6', 'Python / Flask', 'Jinja', 'Sass / BEM']}
+          artwork="/images/international-city.webp"
+        />
       </main>
       <footer className={styles.footer}>
         <span className={styles.footerLabel}>FRONTEND ENGINEERING. INTERFACE CRAFT.</span>
