@@ -12,7 +12,11 @@ with its own conceptual environment, motion/static behavior, and verification.
 **Blocked by:** 01 — Build the CrowdComfort via VanHack chapter; its shared
 presentation must be available in the current main base before implementation.
 
-**Status:** ready-for-agent
+**Status:** in-progress
+
+**Branch:** `feat/professional-chapters-02-crowdcomfort`
+
+**Review baseline:** `a7e489dc725f77bd9fbfaf61e1aa9896e2baadca` (current `origin/main`, including merged PR #3).
 
 - [ ] The chapter follows CrowdComfort via VanHack in reverse chronological order, outside the bounded Opening stage, with all content in normal document flow.
 - [ ] Display CrowdComfort, Software Engineer, Jan 2020 – Dec 2023, the exact approved introduction, and all three approved contributions.
