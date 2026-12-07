@@ -1,5 +1,6 @@
 import { useRef } from 'react';
 import { useOpeningTransition } from './useOpeningTransition';
+import { ProfessionalChapter } from './ProfessionalChapter';
 import * as styles from './Opening.css';
 
 export function Opening() {
@@ -45,6 +46,20 @@ export function Opening() {
             </div>
           </section>
         </div>
+        <ProfessionalChapter
+          id="crowdcomfort-via-vanhack"
+          company="CrowdComfort via VanHack"
+          role="Software Developer"
+          period="Jan 2024 – Sep 2026"
+          introduction="Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+          contributions={[
+            'Built an interactive tool to render and navigate building floor plans.',
+            'Developed custom AG Grid components and configurations for route data and reporting.',
+            'Led the migration from React 16 to React 18 and from class components to functions and hooks.',
+          ]}
+          technologies={['React', 'Hooks', 'AG Grid']}
+          artwork="/images/building-plans.webp"
+        />
       </main>
       <footer className={styles.footer}>
         <span className={styles.footerLabel}>FRONTEND ENGINEERING. INTERFACE CRAFT.</span>
