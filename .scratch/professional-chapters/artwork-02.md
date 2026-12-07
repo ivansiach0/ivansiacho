@@ -4,7 +4,7 @@ Generated with the built-in image generation tool. The first chapter's artwork
 was inspected and used only as a visual-style reference. The new scene depicts
 imaginary physical building systems, not client software or supplied assets.
 
-Final delivery: `public/images/building-operations.webp`, 1672 × 941,
+Final delivery: `public/images/building-operations.webp`, 1672 × 941, 322,110 bytes,
 encoded from the generated PNG using Sharp WebP quality 88. Existing assets
 were preserved. Generation source: `exec-5758ec78-32b4-4a56-ba66-a43ceeacea36.png`
 in this chat's generated-images directory. The generated scene was visually
