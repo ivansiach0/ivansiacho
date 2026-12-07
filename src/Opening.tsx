@@ -60,6 +60,20 @@ export function Opening() {
           technologies={['React', 'Hooks', 'AG Grid']}
           artwork="/images/building-plans.webp"
         />
+        <ProfessionalChapter
+          id="crowdcomfort"
+          company="CrowdComfort"
+          role="Software Engineer"
+          period="Jan 2020 – Dec 2023"
+          introduction="Frontend engineering for a SaaS platform supporting building comfort, maintenance, and safety reporting."
+          contributions={[
+            'Developed and maintained a React and TypeScript frontend integrated with a Python/Flask backend.',
+            'Led the migration of the Material UI styling layer across the codebase.',
+            'Used MobX to manage state across a component-based application architecture.',
+          ]}
+          technologies={['React', 'TypeScript', 'MUI', 'MobX', 'Python / Flask']}
+          artwork="/images/building-operations.webp"
+        />
       </main>
       <footer className={styles.footer}>
         <span className={styles.footerLabel}>FRONTEND ENGINEERING. INTERFACE CRAFT.</span>
