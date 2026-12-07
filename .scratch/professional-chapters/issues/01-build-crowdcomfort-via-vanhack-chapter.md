@@ -1,0 +1,48 @@
+# 01: Build the CrowdComfort via VanHack chapter
+
+**Specification:** [Professional Chapters](../spec.md)
+
+**Approved copy:** [CrowdComfort via VanHack](../copy-draft.md#crowdcomfort-via-vanhack)
+
+**What to build:** A complete first Professional chapter after the Experience
+bridge, letting recruiters assess Ivan's recent CrowdComfort assignment through
+VanHack. Combine the approved professional content with original conceptual
+artwork, restrained background motion, and accessible static alternatives.
+Establish the focused chapter presentation that the next two tickets will reuse.
+
+**Blocked by:** None (can start immediately).
+
+**Status:** in-progress
+
+**Branch:** `feat/professional-chapters-01-crowdcomfort-via-vanhack`
+
+**Review baseline:** `e0191060697ba146c506df84679e76266ccaeb21` (current `origin/main`).
+
+- [ ] The chapter follows the existing Experience bridge, outside the bounded Opening stage, and leads naturally to the existing footer without placeholders for later chapters.
+- [ ] Display CrowdComfort via VanHack, Software Developer, Jan 2024 – Sep 2026, the exact approved introduction, and all three approved contributions.
+- [ ] Clearly identify VanHack as the contractual relationship for the CrowdComfort assignment, preserving the approved attribution and avoiding invented metrics or outcomes.
+- [ ] Display the approved React, Hooks, and AG Grid technology labels without attributing unverified technologies to the work.
+- [ ] Original project-local artwork suggests building plans, buildings, and operational data within the existing nighttime city identity. A visible conceptual-artwork disclosure distinguishes it from a real product screenshot.
+- [ ] Background zoom and fades follow native scroll and reverse coherently. Chapter text remains legible and reachable in normal document flow, without pinning or scroll interception.
+- [ ] Mobile uses a readable composition and lighter motion. Reduced-motion and constrained-layout alternatives retain complete static content and artwork.
+- [ ] Viewport, text-size, and preference changes clean up or rebuild effects without duplicate artifacts, hidden text, or focus loss.
+- [ ] Semantic headings and contribution lists, readable typography, required contrast, visible focus, and keyboard access meet the specification.
+- [ ] The chapter remains readable when its artwork fails, without a loading gate or broken controls.
+- [ ] Existing Opening artwork, transition states, reversal, Skip animation destination/focus, and email/LinkedIn behavior remain correct on the extended page.
+- [ ] Establish shared presentation only for the approved chapter fields and behavior; introduce no general scene engine, CMS, or future-feature placeholders.
+- [ ] Verify rendered entry/middle/exit states, reverse scroll, desktop, 320px and typical mobile, short landscape, 200% text, static alternatives, contact/focus, image failure, and lifecycle cleanup; record evidence and environment limitations.
+- [ ] TypeScript checking and the production build pass, and the served build is smoke-tested at the agreed browser boundary.
+- [ ] Standards and Spec reviews are completed against a recorded fixed-point commit, with actionable findings resolved for this ticket's delivery subset.
+- [ ] Publish the implementation through its own branch and PR against main, recording the URL locally without automatically merging.
+
+## Comments
+
+The owner approved the three-ticket breakdown and reviewed the publication prompt.
+This ticket delivers only the recent CrowdComfort chapter and the shared
+presentation needed by tickets 02 and 03. The remaining chapter content and
+artwork are not acceptance requirements for this PR.
+
+Execute this ticket first. Subsequent branches must have its shared presentation
+available in the current main base before reusing it. Expanded case studies,
+recreated client interfaces, navigation, CV downloads, and deployment remain out
+of scope.
