@@ -1,0 +1,166 @@
+[
+  {
+    "overflow": false,
+    "planes": [
+      {
+        "depth": "distant",
+        "opacity": "1",
+        "transform": "matrix(1.0565, 0, 0, 1.0565, 0, 7.224)"
+      },
+      {
+        "depth": "architecture",
+        "opacity": "0.375",
+        "transform": "matrix(1.0888, 0, 0, 1.0888, 16.6968, 17.4153)"
+      },
+      {
+        "depth": "foreground",
+        "opacity": "0",
+        "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+      }
+    ],
+    "sceneOpacity": "0.4348",
+    "scroll": 1200
+  },
+  {
+    "overflow": false,
+    "planes": [
+      {
+        "depth": "distant",
+        "opacity": "1",
+        "transform": "matrix(1.053, 0, 0, 1.053, 0, 5.418)"
+      },
+      {
+        "depth": "architecture",
+        "opacity": "1",
+        "transform": "matrix(1.0829, 0, 0, 1.0829, 13.7822, 14.1897)"
+      },
+      {
+        "depth": "foreground",
+        "opacity": "0.5",
+        "transform": "matrix(1.1356, 0, 0, 1.1356, 12.8002, 24.5815)"
+      }
+    ],
+    "sceneOpacity": "0.8696",
+    "scroll": 1400
+  },
+  {
+    "overflow": false,
+    "planes": [
+      {
+        "depth": "distant",
+        "opacity": "1",
+        "transform": "matrix(1.0425, 0, 0, 1.0425, 0, 0)"
+      },
+      {
+        "depth": "architecture",
+        "opacity": "1",
+        "transform": "matrix(1.065, 0, 0, 1.065, 5.04, 4.515)"
+      },
+      {
+        "depth": "foreground",
+        "opacity": "1",
+        "transform": "matrix(1.1022, 0, 0, 1.1022, 0.80064, 5.76927)"
+      }
+    ],
+    "sceneOpacity": "1",
+    "scroll": 2000
+  },
+  {
+    "overflow": false,
+    "planes": [
+      {
+        "depth": "distant",
+        "opacity": "1",
+        "transform": "matrix(1.032, 0, 0, 1.032, 0, -5.418)"
+      },
+      {
+        "depth": "architecture",
+        "opacity": "1",
+        "transform": "matrix(1.0471, 0, 0, 1.0471, -3.70224, -5.15974)"
+      },
+      {
+        "depth": "foreground",
+        "opacity": "0.6667",
+        "transform": "matrix(1.0689, 0, 0, 1.0689, -11.2003, -13.0429)"
+      }
+    ],
+    "sceneOpacity": "0.9091",
+    "scroll": 2600
+  },
+  {
+    "overflow": false,
+    "planes": [
+      {
+        "depth": "distant",
+        "opacity": "1",
+        "transform": "matrix(1.053, 0, 0, 1.053, 0, 5.418)"
+      },
+      {
+        "depth": "architecture",
+        "opacity": "1",
+        "transform": "matrix(1.0829, 0, 0, 1.0829, 13.7822, 14.1897)"
+      },
+      {
+        "depth": "foreground",
+        "opacity": "0.5",
+        "transform": "matrix(1.1356, 0, 0, 1.1356, 12.8002, 24.5815)"
+      }
+    ],
+    "sceneOpacity": "0.8696",
+    "scroll": 1400
+  },
+  {
+    "check": "stagger-cleanup-static",
+    "state": {
+      "overflow": false,
+      "planes": [
+        {
+          "depth": "distant",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "depth": "architecture",
+          "opacity": "1",
+          "transform": "none"
+        },
+        {
+          "depth": "foreground",
+          "opacity": "1",
+          "transform": "none"
+        }
+      ],
+      "sceneOpacity": "1",
+      "scroll": 977
+    }
+  },
+  {
+    "check": "stagger-mobile-navigation",
+    "state": {
+      "overflow": false,
+      "planes": [
+        {
+          "depth": "distant",
+          "opacity": "1",
+          "transform": "matrix(1.0288, 0, 0, 1.0288, 0, 0.457002)"
+        },
+        {
+          "depth": "architecture",
+          "opacity": "1",
+          "transform": "matrix(1.0421, 0, 0, 1.0421, 0.63453, 1.46735)"
+        },
+        {
+          "depth": "foreground",
+          "opacity": "1",
+          "transform": "matrix(1.0562, 0, 0, 1.0562, 0.46683, 2.40479)"
+        }
+      ],
+      "sceneOpacity": "1",
+      "scroll": 1286.5
+    }
+  },
+  {
+    "check": "final-production-logs",
+    "logs": []
+  }
+]

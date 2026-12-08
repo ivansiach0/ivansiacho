@@ -1,0 +1,34 @@
+# 02: Connect Opening and Experience bridge
+
+**Specification:** [Layered Section Transitions](../spec.md)
+
+**What to build:** Extend the approved layered direction to the Opening and its
+connection with the Experience bridge, preserving the introduction's bounded
+pause, readable overview, and direct routes into the first Professional chapter.
+
+**Blocked by:** 01 — Layer CrowdComfort via VanHack (reviewed visual direction and first connection).
+
+**Status:** ready-for-agent
+
+## Acceptance criteria
+
+- [ ] Begin after ticket 01 is complete and integrated into the current main, using its owner-reviewed visual direction.
+- [ ] Reuse the existing city and conceptual figure where practical and deliver aligned distant, intermediate, and foreground planes, reconstructing missing regions as needed. Record prompts and provenance for new artwork.
+- [ ] Preserve the nighttime identity, approved Opening and Experience bridge text, conceptual portrait disclosure, and existing content order. The bridge can continue adjacent scenery without requiring an unrelated visual world.
+- [ ] Deliver independent layer movement, continuous zoom, coordinated fades, and a dark transition veil from Opening to bridge, with a coherent handoff to the ticket 01 connection.
+- [ ] Retain the Opening's bounded pause and existing introduction-to-bridge reading behavior. Add no chapter pauses or chapter-only animation distance; all professional content remains in normal flow.
+- [ ] Forward, reverse, repeated traversal, and rapid direction changes restore coherent states. Inspect intermediate compositions for gaps, image boundaries, mattes, duplicate subjects, and text/control contrast.
+- [ ] Home reveals the initial Opening; Selected experience reveals the readable completed bridge. Skip animation jumps directly to the bridge with its existing focus behavior without playing the skipped sequence.
+- [ ] Preserve all five Menu destinations, current-section indication, published fragments, direct loads, reloads, Back/Forward, unknown-fragment behavior, modified links, and heading visibility/focus. Manual scrolling does not alter history or the address.
+- [ ] Menu opening/dismissal during progression preserves focus, reading position, and scroll locking. Header contacts and responsive alternatives remain usable.
+- [ ] Verify desktop, 320 CSS-pixel width, typical mobile, short landscape, and 200% enlarged text. Reduce mobile movement and retain complete static normal-flow presentation when motion preference or geometry requires it.
+- [ ] Resizing, live motion-preference changes, and remounting leave no duplicate triggers/spacers, stale styles, hidden destinations, lost focus, or application errors.
+- [ ] Individual layer failures and complete artwork failure retain readable content and usable controls without a loading gate.
+- [ ] Record browser evidence and verification limits; TypeScript, production build, and served-build smoke checks pass. Confirm the first chapter's connection still works in both directions.
+- [ ] Record the ticket branch and fixed baseline before implementation, resolve Standards and Spec findings, and publish one draft PR with its URL recorded. Do not merge automatically.
+
+## Comments
+
+- This ticket depends on ticket 01's accepted composition and integrated transition
+  behavior, rather than on speculative artwork or a separate shared-engine task.
+- Branch, baseline, review results, and PR URL will be recorded when work starts.

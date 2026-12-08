@@ -49,7 +49,7 @@ export const secondaryLink = style([contactLink, { color: white, background: ink
 export const skipLink = style([contactLink, { width: 'auto', color: muted, fontSize: '.875rem', fontWeight: 400, textDecoration: 'underline', textUnderlineOffset: '4px', padding: '.75rem .5rem', selectors: { '&:hover': { color: white } } }]);
 
 export const stage = style({
-  position: 'relative', background: ink,
+  position: 'relative', zIndex: 2,
   selectors: { [`${page}[data-motion="enhanced"] &`]: { height: 'var(--scene-height)', overflow: 'hidden' } },
 });
 
@@ -92,7 +92,7 @@ export const bridge = style({
   position: 'relative', display: 'flex', alignItems: 'center', minHeight: 'var(--scene-height, 80svh)', padding: `4rem ${gutter}`,
   selectors: { [`${page}[data-motion="enhanced"] &`]: { position: 'absolute', inset: 0, height: '100%', minHeight: 0, paddingTop: '2.5rem', paddingBottom: '2.5rem' } },
 });
-export const bridgeCopy = style({ width: '100%', maxWidth: '56rem', minWidth: 0 });
+export const bridgeCopy = style({ position: 'relative', zIndex: 2, width: '100%', maxWidth: '56rem', minWidth: 0 });
 export const bridgeHeading = style({
   fontSize: 'clamp(3rem, 7.5vw, 7rem)', fontWeight: 400, lineHeight: 1.05, letterSpacing: '-.055em', overflowWrap: 'anywhere',
   scrollMarginTop: 'var(--focus-offset, 1.5rem)',

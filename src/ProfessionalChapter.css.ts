@@ -3,11 +3,20 @@ import { globalStyle, style } from '@vanilla-extract/css';
 const mobile = 'screen and (max-width: 700px)';
 
 export const chapter = style({
-  position: 'relative', isolation: 'isolate', background: '#0a121a',
+  position: 'relative', isolation: 'isolate', zIndex: 1, background: '#0a121a',
   padding: 'clamp(4rem, 9vw, 9rem) clamp(1.5rem, 5vw, 5.5rem) 2rem',
   minHeight: '100svh', overflowWrap: 'anywhere',
+  selectors: { '&[data-chapter-motion="layered"]': { background: 'transparent' } },
 });
-export const artwork = style({ position: 'absolute', inset: 0, zIndex: -1, overflow: 'hidden' });
+export const artwork = style({
+  position: 'absolute', inset: 0, zIndex: -1, overflow: 'hidden', pointerEvents: 'none', background: '#0a121a',
+  selectors: {
+    [`${chapter}[data-chapter-motion="layered"] &`]: {
+      position: 'fixed', top: 'var(--chapter-scene-top, 0px)',
+    },
+  },
+});
+export const veil = style({ position: 'absolute', inset: 0, background: '#0a121a', opacity: 0 });
 export const image = style({
   position: 'absolute', inset: 0, backgroundSize: 'cover', backgroundPosition: '70% center',
   '@media': { [mobile]: { backgroundPosition: '65% top' } },

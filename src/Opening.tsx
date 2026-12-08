@@ -63,6 +63,11 @@ export function Opening() {
           ]}
           technologies={['React', 'Hooks', 'AG Grid']}
           artwork="/images/building-plans.webp"
+          layers={{
+            distant: '/images/building-plans-distant.webp',
+            architecture: '/images/building-plans-architecture.webp',
+            foreground: '/images/building-plans-foreground.webp',
+          }}
         />
         <ProfessionalChapter
           id="crowdcomfort"

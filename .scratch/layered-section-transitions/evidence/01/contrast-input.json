@@ -1,0 +1,762 @@
+[
+  {
+    "height": 1000,
+    "surfaces": [
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 444.7734375,
+            "x": 72
+          },
+          {
+            "right": 968,
+            "x": 72
+          },
+          {
+            "right": 527.5546875,
+            "x": 72
+          }
+        ],
+        "text": "Selected experience"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 527.5546875,
+            "x": 72
+          }
+        ],
+        "text": "experience"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 619.796875,
+            "x": 72
+          },
+          {
+            "right": 419.1171875,
+            "x": 72
+          }
+        ],
+        "text": "Building products at CrowdComfort. Crafting global experiences at Huge."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 221.078125,
+            "x": 72
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 625.8046875,
+            "x": 72
+          },
+          {
+            "right": 351.8125,
+            "x": 72
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 285.7734375,
+            "x": 72
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 637.9609375,
+            "x": 72
+          },
+          {
+            "right": 644.4921875,
+            "x": 72
+          },
+          {
+            "right": 230.6171875,
+            "x": 72
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 559.8515625,
+            "x": 92
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 643.4375,
+            "x": 92
+          },
+          {
+            "right": 159.59375,
+            "x": 92
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 693.203125,
+            "x": 92
+          },
+          {
+            "right": 170.28125,
+            "x": 92
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 108.578125,
+            "x": 72
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 160.265625,
+            "x": 120.578125
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 222.8359375,
+            "x": 172.265625
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 377.3671875,
+            "x": 84
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "height": 740,
+    "surfaces": [
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 189.6796875,
+            "x": 24
+          },
+          {
+            "right": 296,
+            "x": 24
+          },
+          {
+            "right": 226.46875,
+            "x": 24
+          }
+        ],
+        "text": "Selected experience"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 226.46875,
+            "x": 24
+          }
+        ],
+        "text": "experience"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 199.6640625,
+            "x": 24
+          },
+          {
+            "right": 293,
+            "x": 24
+          },
+          {
+            "right": 213.0078125,
+            "x": 24
+          }
+        ],
+        "text": "Building products at CrowdComfort. Crafting global experiences at Huge."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 173.078125,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 278.578125,
+            "x": 24
+          },
+          {
+            "right": 241.125,
+            "x": 24
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 237.7734375,
+            "x": 24
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 290.8671875,
+            "x": 24
+          },
+          {
+            "right": 278.609375,
+            "x": 24
+          },
+          {
+            "right": 278.6328125,
+            "x": 24
+          },
+          {
+            "right": 267.3984375,
+            "x": 24
+          },
+          {
+            "right": 290.4453125,
+            "x": 24
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 273.4609375,
+            "x": 44
+          },
+          {
+            "right": 277.9453125,
+            "x": 44
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 237.8671875,
+            "x": 44
+          },
+          {
+            "right": 289.484375,
+            "x": 44
+          },
+          {
+            "right": 219.234375,
+            "x": 44
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 290.3515625,
+            "x": 44
+          },
+          {
+            "right": 216.5234375,
+            "x": 44
+          },
+          {
+            "right": 248.578125,
+            "x": 44
+          },
+          {
+            "right": 91.140625,
+            "x": 44
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 60.578125,
+            "x": 24
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 112.265625,
+            "x": 72.578125
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 174.8359375,
+            "x": 124.265625
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 253.109375,
+            "x": 36
+          },
+          {
+            "right": 108.375,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      }
+    ],
+    "width": 320
+  },
+  {
+    "height": 844,
+    "surfaces": [
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 189.6796875,
+            "x": 24
+          },
+          {
+            "right": 366,
+            "x": 24
+          },
+          {
+            "right": 226.46875,
+            "x": 24
+          }
+        ],
+        "text": "Selected experience"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 226.46875,
+            "x": 24
+          }
+        ],
+        "text": "experience"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 339.6953125,
+            "x": 24
+          },
+          {
+            "right": 347.53125,
+            "x": 24
+          }
+        ],
+        "text": "Building products at CrowdComfort. Crafting global experiences at Huge."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 173.078125,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 337.3671875,
+            "x": 24
+          },
+          {
+            "right": 182.3359375,
+            "x": 24
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 237.7734375,
+            "x": 24
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 290.8671875,
+            "x": 24
+          },
+          {
+            "right": 317.5390625,
+            "x": 24
+          },
+          {
+            "right": 354.1875,
+            "x": 24
+          },
+          {
+            "right": 334.140625,
+            "x": 24
+          },
+          {
+            "right": 109.2265625,
+            "x": 24
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 304.6015625,
+            "x": 44
+          },
+          {
+            "right": 246.8046875,
+            "x": 44
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 360.6171875,
+            "x": 44
+          },
+          {
+            "right": 346.4140625,
+            "x": 44
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 358.8359375,
+            "x": 44
+          },
+          {
+            "right": 357.0625,
+            "x": 44
+          },
+          {
+            "right": 91.140625,
+            "x": 44
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 60.578125,
+            "x": 24
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 112.265625,
+            "x": 72.578125
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 174.8359375,
+            "x": 124.265625
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 329.3671875,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      }
+    ],
+    "width": 390
+  },
+  {
+    "height": 390,
+    "surfaces": [
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 260.6875,
+            "x": 42.1953125
+          },
+          {
+            "right": 801.8046875,
+            "x": 42.1953125
+          },
+          {
+            "right": 309.203125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Selected experience"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 309.203125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "experience"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 492.4140625,
+            "x": 42.1953125
+          },
+          {
+            "right": 231.203125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Building products at CrowdComfort. Crafting global experiences at Huge."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 191.2734375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 366.78125,
+            "x": 42.1953125
+          },
+          {
+            "right": 206.1953125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 255.96875,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 608.15625,
+            "x": 42.1953125
+          },
+          {
+            "right": 614.6875,
+            "x": 42.1953125
+          },
+          {
+            "right": 200.8125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 530.046875,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 613.6328125,
+            "x": 62.1953125
+          },
+          {
+            "right": 129.7890625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "rects": [
+          {
+            "right": 663.3984375,
+            "x": 62.1953125
+          },
+          {
+            "right": 140.4765625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 78.7734375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 130.4609375,
+            "x": 90.7734375
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "rects": [
+          {
+            "right": 193.03125,
+            "x": 142.4609375
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "rects": [
+          {
+            "right": 347.5625,
+            "x": 54.1953125
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      }
+    ],
+    "width": 844
+  }
+]
