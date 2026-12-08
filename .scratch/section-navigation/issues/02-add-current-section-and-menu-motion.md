@@ -11,7 +11,7 @@ and all existing navigation accessibility and history guarantees.
 modal, destinations, and history behavior must be available in the current main
 base before implementing this enhancement.
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** `feat/section-navigation-02-orientation-motion`
 
@@ -30,7 +30,7 @@ base before implementing this enhancement.
 - [x] Verify section indication and menu motion on desktop, 320px and typical mobile, short landscape, 200% text, and reduced-motion/static alternatives; include rapid actions, lifecycle changes, keyboard/focus, history, and complete portfolio regressions with recorded evidence and limits.
 - [x] TypeScript and production build pass, with a smoke test of the served result.
 - [x] Complete Standards and Spec reviews against the recorded fixed point, resolving actionable findings for this ticket's subset.
-- [ ] Publish through its own branch and draft PR against current main; record its URL without automatic merge or deployment.
+- [x] Publish through its own branch and draft PR against current main; record its URL without automatic merge or deployment.
 
 ## Comments
 
@@ -43,4 +43,6 @@ is included. Keep parent specification status separate from ticket progress.
 
 Rendered evidence: [verification](../verification-02.md).
 Independent reviews: [report](../review-02.md), Standards 0; Spec 0 findings.
-Local acceptance is complete; remote publication is pending.
+Local acceptance and remote publication are complete. The PR remains open as a draft; no merge was performed.
+
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/7

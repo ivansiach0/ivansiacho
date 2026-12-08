@@ -8,7 +8,8 @@ to-spec prompt. The [specification](spec.md) is published as ready-for-agent.
 The owner approved the two-ticket breakdown and blocking edge. Ticket 01 is
 integrated into main through PR #6. Ticket 02 implementation and independent
 Standards/Spec reviews are complete with zero findings; remote publication is
-being finalized. Parent specification status remains separate from ticket progress.
+complete through draft PR #7. Both approved navigation tickets are implemented
+and reviewed; PR #7 remains unmerged. Parent specification status remains separate from ticket progress.
 
 ## Approved direction
 
