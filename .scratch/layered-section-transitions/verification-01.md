@@ -103,5 +103,21 @@ and static composite before runtime integration.
 
 ## Review and publication
 
-Standards and Spec review are pending. The branch is local until its draft PR
-is published; integration and deployment are not part of this verification.
+- Standards initial review: zero findings. Spec initial review: one P2 for
+  synchronized layer timing despite different movement amplitudes.
+- Added staggered architecture and foreground movement ranges and independent
+  entrance/exit fades while the distant plate remains continuous behind them.
+  Rebuilt successfully and repeated targeted production checks.
+- At scroll 1200 the architecture opacity was 0.375 and foreground 0; at 1400
+  they were 1 and 0.5; at reading state 2000 both were 1. At exit sample 2600
+  architecture remained 1 while foreground was 0.6667. Reversing to 1400
+  reproduced the exact same transforms and opacities as the forward sample.
+- Static cleanup reset all plane opacity values to 1 and all transforms to none.
+  Mobile Menu selection still revealed the focused first chapter with complete
+  scenery. Final production warning/error logs remained empty. See
+  [staggered timing checks](evidence/01/staggered-timing.json).
+- Updated the three production screenshots after the timing fix. Replaced an
+  initial mobile screenshot affected by a browser viewport repaint race with
+  a separately captured and visually verified 390 × 844 image.
+- Targeted Spec re-review and draft PR publication remain pending. Integration
+  and deployment are not part of this verification.
