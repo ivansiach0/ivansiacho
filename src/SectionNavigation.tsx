@@ -1,49 +1,17 @@
-import { useLayoutEffect, useRef, useState } from 'react';
+import type { RefObject } from 'react';
 import { createPortal } from 'react-dom';
 import { sectionDestinations } from './sectionDestinations';
 import type { SectionDestination } from './sectionDestinations';
+import { useMenuDialog } from './useMenuDialog';
+import { useCurrentSection } from './useCurrentSection';
 import * as styles from './SectionNavigation.css';
 
-export function SectionNavigation({ navigate }: { navigate: (id: SectionDestination) => void }) {
-  const [open, setOpen] = useState(false);
-  const button = useRef<HTMLButtonElement>(null);
-  const dialog = useRef<HTMLDialogElement>(null);
-  const release = useRef<((restorePosition: boolean) => void) | null>(null);
-
-  useLayoutEffect(() => {
-    if (!open) return;
-    const panel = dialog.current!;
-    const position = window.scrollY;
-    const htmlOverflow = document.documentElement.style.overflow;
-    document.documentElement.style.overflow = 'hidden';
-    panel.showModal();
-    release.current = restorePosition => {
-      document.documentElement.style.overflow = htmlOverflow;
-      release.current = null;
-      panel.close();
-      if (restorePosition) window.scrollTo({ top: position, behavior: 'instant' });
-    };
-    const onHistory = () => {
-      release.current?.(false);
-      setOpen(false);
-    };
-    window.addEventListener('popstate', onHistory);
-    window.addEventListener('hashchange', onHistory);
-    return () => {
-      window.removeEventListener('popstate', onHistory);
-      window.removeEventListener('hashchange', onHistory);
-      release.current?.(true);
-    };
-  }, [open]);
-
-  const close = (restorePosition = true) => {
-    release.current?.(restorePosition);
-    setOpen(false);
-    if (restorePosition) button.current?.focus({ preventScroll: true });
-  };
+export function SectionNavigation({ navigate, page }: { navigate: (id: SectionDestination) => void; page: RefObject<HTMLDivElement | null> }) {
+  const { open, button, dialog, content, show, close } = useMenuDialog();
+  const current = useCurrentSection(page, open);
 
   return <>
-    <button ref={button} className={styles.menuButton} type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls="section-menu" onClick={() => setOpen(true)}>Menu</button>
+    <button ref={button} className={styles.menuButton} type="button" aria-haspopup="dialog" aria-expanded={open} aria-controls="section-menu" onClick={show}>Menu</button>
     {createPortal(
       <dialog ref={dialog} id="section-menu" className={styles.panel} aria-labelledby="section-menu-title" onCancel={event => { event.preventDefault(); close(); }} onKeyDown={event => {
         if (event.key !== 'Tab') return;
@@ -62,21 +30,22 @@ export function SectionNavigation({ navigate }: { navigate: (id: SectionDestinat
           <h2 id="section-menu-title" className={styles.title}>Explore</h2>
           <button className={styles.closeButton} type="button" autoFocus onClick={() => close()}>Close</button>
         </div>
-        <nav aria-label="Section navigation">
-          <ul className={styles.destinations}>
-            {sectionDestinations.map(destination => <li key={destination.id}>
-              <a className={styles.destination} href={`#${destination.id}`} onClick={event => {
-                if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-                event.preventDefault();
-                close(false);
-                navigate(destination.id);
-              }}>{destination.label}</a>
-            </li>)}
-          </ul>
-        </nav>
-        <div className={styles.contacts}>
-          <a href="mailto:ivanfernandosia@gmail.com">Get in touch</a>
-          <a href="https://www.linkedin.com/in/ivan-siachoque-17491247/">LinkedIn</a>
+        <div ref={content}>
+          <nav aria-label="Section navigation">
+            <ul className={styles.destinations}>
+              {sectionDestinations.map(destination => <li key={destination.id}>
+                <a className={styles.destination} href={`#${destination.id}`} aria-current={current === destination.id ? 'location' : undefined} onClick={event => {
+                  if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                  event.preventDefault();
+                  close(false, () => navigate(destination.id));
+                }}>{destination.label}</a>
+              </li>)}
+            </ul>
+          </nav>
+          <div className={styles.contacts}>
+            <a href="mailto:ivanfernandosia@gmail.com">Get in touch</a>
+            <a href="https://www.linkedin.com/in/ivan-siachoque-17491247/">LinkedIn</a>
+          </div>
         </div>
       </dialog>, document.body,
     )}

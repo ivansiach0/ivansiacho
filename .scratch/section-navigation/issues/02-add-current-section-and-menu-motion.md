@@ -11,7 +11,11 @@ and all existing navigation accessibility and history guarantees.
 modal, destinations, and history behavior must be available in the current main
 base before implementing this enhancement.
 
-**Status:** ready-for-agent
+**Status:** in-progress
+
+**Branch:** `feat/section-navigation-02-orientation-motion`
+
+**Review baseline:** `4ad971ced20cfaa16bc58b78b9ef5c116db7a697` (current `origin/main`, merged PR #6).
 
 - [ ] Highlight one coherent current destination inside the panel with both a visible cue and accessible current-destination semantics; keep the header label Menu.
 - [ ] Determine the current section from actual page position, including manual downward/upward scrolling, chapter boundaries, first/last sections, and enhanced/static layouts.

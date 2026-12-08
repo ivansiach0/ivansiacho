@@ -22,8 +22,9 @@ email and LinkedIn remain outside the fading content.
 Menu opens accessible section navigation with direct links to Home, Selected
 experience, and the three Professional chapters. Close or Escape returns to the
 reading position; choosing a section focuses its heading. Section fragments
-support sharing, reloads, and browser Back/Forward. The first navigation ticket
-uses an immediate panel; current-section indication and transitions follow later.
+support sharing, reloads, and browser Back/Forward. The menu highlights the section
+at the current reading position without changing the URL during scrolling. Brief
+panel-content transitions become immediate when reduced motion is preferred.
 
 The development server uses port 5173 and fails if that port is occupied.
 Stop the process listening on that port on macOS or Linux:

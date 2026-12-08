@@ -1,0 +1,574 @@
+[
+  {
+    "label": "opening-animation",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "contentStyle": "translate: none; rotate: none; scale: none; transform: translate(0px, 0px); opacity: 1;",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "Close",
+    "locked": "hidden",
+    "nameOpacity": "1",
+    "open": true,
+    "scroll": 0
+  },
+  {
+    "label": "closing-in-flight",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "manual-opening",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0.8333",
+    "open": false,
+    "scroll": 300
+  },
+  {
+    "label": "manual-pinned-bridge",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0.6667",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#selected-experience",
+        "text": "Selected experience"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 900
+  },
+  {
+    "label": "manual-recent-chapter",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-via-vanhack-title",
+        "text": "CrowdComfort via VanHack"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 1900
+  },
+  {
+    "label": "manual-earlier-chapter",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-title",
+        "text": "CrowdComfort"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 2900
+  },
+  {
+    "label": "manual-last-chapter",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#huge-google-pay-title",
+        "text": "Huge / Google Pay"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 3900
+  },
+  {
+    "label": "upward-earlier",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-title",
+        "text": "CrowdComfort"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 2900
+  },
+  {
+    "label": "upward-recent",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-via-vanhack-title",
+        "text": "CrowdComfort via VanHack"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 1900
+  },
+  {
+    "label": "upward-bridge",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0.6667",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#selected-experience",
+        "text": "Selected experience"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 900
+  },
+  {
+    "label": "upward-home",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "select-Selected experience",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#selected-experience",
+        "text": "Selected experience"
+      }
+    ],
+    "focus": "selected-experience",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 1000
+  },
+  {
+    "label": "select-CrowdComfort via VanHack",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-via-vanhack-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-via-vanhack-title",
+        "text": "CrowdComfort via VanHack"
+      }
+    ],
+    "focus": "crowdcomfort-via-vanhack-title",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 2055
+  },
+  {
+    "label": "select-CrowdComfort",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-title",
+        "text": "CrowdComfort"
+      }
+    ],
+    "focus": "crowdcomfort-title",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 3055
+  },
+  {
+    "label": "select-Huge / Google Pay",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#huge-google-pay-title",
+        "text": "Huge / Google Pay"
+      }
+    ],
+    "focus": "huge-google-pay-title",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 4055
+  },
+  {
+    "label": "select-Home",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "opening-title",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "destination-interrupts-close",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#huge-google-pay-title",
+        "text": "Huge / Google Pay"
+      }
+    ],
+    "focus": "huge-google-pay-title",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 4055
+  },
+  {
+    "label": "history-cancels-pending-close",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "opening-title",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "reduced-during-opening",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "Close",
+    "locked": "hidden",
+    "nameOpacity": "1",
+    "open": true,
+    "scroll": 0
+  },
+  {
+    "label": "reduced-destination-static",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-title",
+        "text": "CrowdComfort"
+      }
+    ],
+    "focus": "crowdcomfort-title",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 2958
+  },
+  {
+    "label": "mobile-static-current",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#crowdcomfort-via-vanhack-title",
+        "text": "CrowdComfort via VanHack"
+      }
+    ],
+    "focus": "Close",
+    "locked": "hidden",
+    "nameOpacity": "1",
+    "open": true,
+    "scroll": 1932
+  },
+  {
+    "label": "mobile-200-home",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "opening-title",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 1011
+  },
+  {
+    "label": "short-static-huge",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#huge-google-pay-title",
+        "text": "Huge / Google Pay"
+      }
+    ],
+    "focus": "huge-google-pay-title",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 2543.5
+  },
+  {
+    "label": "direct-reload-home",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "contentStyle": null,
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "\n    \n    IVANSIACHOQUEMenuSkip ani",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "direct-reload-selected-experience",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "contentStyle": null,
+    "current": [
+      {
+        "id": "#selected-experience",
+        "text": "Selected experience"
+      }
+    ],
+    "focus": "\n    \n    IVANSIACHOQUEMenuSkip ani",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 1000
+  },
+  {
+    "label": "direct-reload-crowdcomfort-via-vanhack-title",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-via-vanhack-title",
+    "bridgeOpacity": "1",
+    "contentStyle": null,
+    "current": [
+      {
+        "id": "#crowdcomfort-via-vanhack-title",
+        "text": "CrowdComfort via VanHack"
+      }
+    ],
+    "focus": "\n    \n    IVANSIACHOQUEMenuSkip ani",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 2055
+  },
+  {
+    "label": "direct-reload-crowdcomfort-title",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "contentStyle": null,
+    "current": [
+      {
+        "id": "#crowdcomfort-title",
+        "text": "CrowdComfort"
+      }
+    ],
+    "focus": "\n    \n    IVANSIACHOQUEMenuSkip ani",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 3055
+  },
+  {
+    "label": "direct-reload-huge-google-pay-title",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "contentStyle": null,
+    "current": [
+      {
+        "id": "#huge-google-pay-title",
+        "text": "Huge / Google Pay"
+      }
+    ],
+    "focus": "\n    \n    IVANSIACHOQUEMenuSkip ani",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 4055
+  },
+  {
+    "label": "history-back-huge",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#huge-google-pay-title",
+        "text": "Huge / Google Pay"
+      }
+    ],
+    "focus": "huge-google-pay-title",
+    "locked": "",
+    "nameOpacity": "0",
+    "open": false,
+    "scroll": 4055
+  },
+  {
+    "label": "history-forward-home",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "opening-title",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "unknown-fallback",
+    "url": "http://127.0.0.1:5175/#not-a-section",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "opening-title",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "reduced-during-close",
+    "url": "http://127.0.0.1:5175/#not-a-section",
+    "bridgeOpacity": "1",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "repeated-escape",
+    "url": "http://127.0.0.1:5175/#not-a-section",
+    "bridgeOpacity": "0",
+    "contentStyle": "",
+    "current": [
+      {
+        "id": "#home",
+        "text": "Home"
+      }
+    ],
+    "focus": "Menu",
+    "locked": "",
+    "nameOpacity": "1",
+    "open": false,
+    "scroll": 0
+  },
+  {
+    "label": "production-restoration",
+    "url": "http://127.0.0.1:4175/#huge-google-pay-title",
+    "current": [
+      "Huge / Google Pay"
+    ],
+    "focus": "Menu",
+    "lock": "",
+    "open": false,
+    "scroll": 4055
+  }
+]
