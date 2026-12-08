@@ -102,6 +102,11 @@ export function Opening() {
           ]}
           technologies={['JavaScript ES6', 'Python / Flask', 'Jinja', 'Sass / BEM']}
           artwork="/images/international-city.webp"
+          layers={{
+            distant: '/images/international-city-distant.webp',
+            architecture: '/images/international-city-architecture.webp',
+            foreground: '/images/international-city-foreground.webp',
+          }}
         />
       </main>
       <footer className={styles.footer}>

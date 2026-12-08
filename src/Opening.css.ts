@@ -104,6 +104,7 @@ export const bridgeDescription = style({ maxWidth: '35rem', color: muted, fontSi
 export const bridgeRule = style({ width: '5rem', maxWidth: '100%', height: '2px', background: accent, marginTop: '2.5rem' });
 
 export const footer = style({
+  position: 'relative', zIndex: 2, background: ink,
   display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1rem 2rem',
   margin: `0 ${gutter}`, padding: '1.5rem 0', borderTop: '1px solid #33424b', color: muted,
   '@media': { [mobile]: { gap: '.75rem', padding: '1.25rem 0' } },

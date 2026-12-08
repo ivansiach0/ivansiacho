@@ -1,0 +1,5027 @@
+[
+  {
+    "check": "desktop-reading",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "native-page-bottom",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1000.1953125,
+        "top": 932,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2500.0068359375,
+          "id": "opening-title",
+          "top": -2754.2099609375
+        },
+        {
+          "bottom": -2486.4990234375,
+          "id": "selected-experience",
+          "top": -2713.2958984375
+        },
+        {
+          "bottom": -1733.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1892.0078125
+        },
+        {
+          "bottom": -812.6953125,
+          "id": "crowdcomfort-title",
+          "top": -892.0078125
+        },
+        {
+          "bottom": 187.3046875,
+          "id": "huge-google-pay-title",
+          "top": 107.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0413, 0, 0, 1.0413, 0, -0.61404)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.063, 0, 0, 1.063, 4.04928, 3.41876)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0984, 0, 0, 1.0984, -0.56016, 3.63728)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4068,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "overlap-3255",
+    "state": {
+      "current": "CrowdComfort",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1813.1953125,
+        "top": 1745,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -1687.0068359375,
+          "id": "opening-title",
+          "top": -1941.2099609375
+        },
+        {
+          "bottom": -1673.4990234375,
+          "id": "selected-experience",
+          "top": -1900.2958984375
+        },
+        {
+          "bottom": -920.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1079.0078125
+        },
+        {
+          "bottom": 0.3046875,
+          "id": "crowdcomfort-title",
+          "top": -79.0078125
+        },
+        {
+          "bottom": 1000.3046875,
+          "id": "huge-google-pay-title",
+          "top": 920.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.038, 0, 0, 1.038, 0, -2.30265)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0574, 0, 0, 1.0574, 1.3248, 0.402738)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0881, 0, 0, 1.0881, -4.29984, -2.22589)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.5543",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0555, 0, 0, 1.0555, 0, 6.72735)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.5469",
+              "transform": "matrix(1.0872, 0, 0, 1.0872, 15.8962, 16.5285)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3255,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "huge-layer-progression",
+    "state": {
+      "current": "CrowdComfort",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1613.1953125,
+        "top": 1545,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -1887.0068359375,
+          "id": "opening-title",
+          "top": -2141.2099609375
+        },
+        {
+          "bottom": -1873.4990234375,
+          "id": "selected-experience",
+          "top": -2100.2958984375
+        },
+        {
+          "bottom": -1120.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1279.0078125
+        },
+        {
+          "bottom": -199.6953125,
+          "id": "crowdcomfort-title",
+          "top": -279.0078125
+        },
+        {
+          "bottom": 800.3046875,
+          "id": "huge-google-pay-title",
+          "top": 720.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0345, 0, 0, 1.0345, 0, -4.10865)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0515, 0, 0, 1.0515, -1.58976, -2.82188)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0769, 0, 0, 1.0769, -8.30016, -8.49723)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.9891",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.052, 0, 0, 1.052, 0, 4.92135)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0812, 0, 0, 1.0812, 12.9816, 13.303)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0.7292",
+              "transform": "matrix(1.1325, 0, 0, 1.1325, 11.7, 22.8576)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3455,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "huge-layer-progression",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1213.1953125,
+        "top": 1145,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2287.0068359375,
+          "id": "opening-title",
+          "top": -2541.2099609375
+        },
+        {
+          "bottom": -2273.4990234375,
+          "id": "selected-experience",
+          "top": -2500.2958984375
+        },
+        {
+          "bottom": -1520.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1679.0078125
+        },
+        {
+          "bottom": -599.6953125,
+          "id": "crowdcomfort-title",
+          "top": -679.0078125
+        },
+        {
+          "bottom": 400.3046875,
+          "id": "huge-google-pay-title",
+          "top": 320.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0.3295",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0275, 0, 0, 1.0275, 0, -7.72065)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.2321",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.045, 0, 0, 1.045, 0, 1.30935)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0693, 0, 0, 1.0693, 7.15248, 6.85287)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.1103, 0, 0, 1.1103, 3.69936, 10.3159)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3855,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "reverse-3255",
+    "state": {
+      "current": "CrowdComfort",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1813.1953125,
+        "top": 1745,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -1687.0068359375,
+          "id": "opening-title",
+          "top": -1941.2099609375
+        },
+        {
+          "bottom": -1673.4990234375,
+          "id": "selected-experience",
+          "top": -1900.2958984375
+        },
+        {
+          "bottom": -920.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1079.0078125
+        },
+        {
+          "bottom": 0.3046875,
+          "id": "crowdcomfort-title",
+          "top": -79.0078125
+        },
+        {
+          "bottom": 1000.3046875,
+          "id": "huge-google-pay-title",
+          "top": 920.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.038, 0, 0, 1.038, 0, -2.30265)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0574, 0, 0, 1.0574, 1.3248, 0.402738)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0881, 0, 0, 1.0881, -4.29984, -2.22589)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.5543",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0555, 0, 0, 1.0555, 0, 6.72735)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.5469",
+              "transform": "matrix(1.0872, 0, 0, 1.0872, 15.8962, 16.5285)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3255,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "rapid-reversal",
+    "state": {
+      "current": "CrowdComfort",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1813.1953125,
+        "top": 1745,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -1687.0068359375,
+          "id": "opening-title",
+          "top": -1941.2099609375
+        },
+        {
+          "bottom": -1673.4990234375,
+          "id": "selected-experience",
+          "top": -1900.2958984375
+        },
+        {
+          "bottom": -920.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1079.0078125
+        },
+        {
+          "bottom": 0.3046875,
+          "id": "crowdcomfort-title",
+          "top": -79.0078125
+        },
+        {
+          "bottom": 1000.3046875,
+          "id": "huge-google-pay-title",
+          "top": 920.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.038, 0, 0, 1.038, 0, -2.30265)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0574, 0, 0, 1.0574, 1.3248, 0.402738)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0881, 0, 0, 1.0881, -4.29984, -2.22589)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.5543",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0555, 0, 0, 1.0555, 0, 6.72735)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.5469",
+              "transform": "matrix(1.0872, 0, 0, 1.0872, 15.8962, 16.5285)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3255,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "menu-Home",
+    "state": {
+      "current": "Home",
+      "focus": "opening-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 5068.1953125,
+        "top": 5000,
+        "zIndex": "2"
+      },
+      "hash": "#home",
+      "headings": [
+        {
+          "bottom": 583.9921875,
+          "id": "opening-title",
+          "top": 329.7890625
+        },
+        {
+          "bottom": 613.5,
+          "id": "selected-experience",
+          "top": 386.703125
+        },
+        {
+          "bottom": 2334.6171875,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": 2175.9921875
+        },
+        {
+          "bottom": 3255.3046875,
+          "id": "crowdcomfort-title",
+          "top": 3175.9921875
+        },
+        {
+          "bottom": 4255.3046875,
+          "id": "huge-google-pay-title",
+          "top": 4175.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 0,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "menu-Selected experience",
+    "state": {
+      "current": "Selected experience",
+      "focus": "selected-experience",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 4068.1953125,
+        "top": 4000,
+        "zIndex": "2"
+      },
+      "hash": "#selected-experience",
+      "headings": [
+        {
+          "bottom": 567.9931640625,
+          "id": "opening-title",
+          "top": 313.7900390625
+        },
+        {
+          "bottom": 581.5009765625,
+          "id": "selected-experience",
+          "top": 354.7041015625
+        },
+        {
+          "bottom": 1334.6171875,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": 1175.9921875
+        },
+        {
+          "bottom": 2255.3046875,
+          "id": "crowdcomfort-title",
+          "top": 2175.9921875
+        },
+        {
+          "bottom": 3255.3046875,
+          "id": "huge-google-pay-title",
+          "top": 3175.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 1000,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "menu-CrowdComfort via VanHack",
+    "state": {
+      "current": "CrowdComfort via VanHack",
+      "focus": "crowdcomfort-via-vanhack-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 3013.1953125,
+        "top": 2945,
+        "zIndex": "2"
+      },
+      "hash": "#crowdcomfort-via-vanhack-title",
+      "headings": [
+        {
+          "bottom": -487.0068359375,
+          "id": "opening-title",
+          "top": -741.2099609375
+        },
+        {
+          "bottom": -473.4990234375,
+          "id": "selected-experience",
+          "top": -700.2958984375
+        },
+        {
+          "bottom": 279.6171875,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 1200.3046875,
+          "id": "crowdcomfort-title",
+          "top": 1120.9921875
+        },
+        {
+          "bottom": 2200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 2120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0.1196",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.059, 0, 0, 1.059, 0, 8.53335)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 2055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "menu-CrowdComfort",
+    "state": {
+      "current": "CrowdComfort",
+      "focus": "crowdcomfort-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 2013.1953125,
+        "top": 1945,
+        "zIndex": "2"
+      },
+      "hash": "#crowdcomfort-title",
+      "headings": [
+        {
+          "bottom": -1487.0068359375,
+          "id": "opening-title",
+          "top": -1741.2099609375
+        },
+        {
+          "bottom": -1473.4990234375,
+          "id": "selected-experience",
+          "top": -1700.2958984375
+        },
+        {
+          "bottom": -720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "crowdcomfort-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 1200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 1120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.1196",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.059, 0, 0, 1.059, 0, 8.53335)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "menu-Huge / Google Pay",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "huge-google-pay-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "history-back",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "crowdcomfort-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 2013.1953125,
+        "top": 1945,
+        "zIndex": "2"
+      },
+      "hash": "#crowdcomfort-title",
+      "headings": [
+        {
+          "bottom": -1487.0068359375,
+          "id": "opening-title",
+          "top": -1741.2099609375
+        },
+        {
+          "bottom": -1473.4990234375,
+          "id": "selected-experience",
+          "top": -1700.2958984375
+        },
+        {
+          "bottom": -720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "crowdcomfort-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 1200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 1120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.1196",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.059, 0, 0, 1.059, 0, 8.53335)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "history-forward",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "huge-google-pay-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "direct-home",
+    "state": {
+      "current": "Home",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 5068.1953125,
+        "top": 5000,
+        "zIndex": "2"
+      },
+      "hash": "#home",
+      "headings": [
+        {
+          "bottom": 583.9921875,
+          "id": "opening-title",
+          "top": 329.7890625
+        },
+        {
+          "bottom": 613.5,
+          "id": "selected-experience",
+          "top": 386.703125
+        },
+        {
+          "bottom": 2334.6171875,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": 2175.9921875
+        },
+        {
+          "bottom": 3255.3046875,
+          "id": "crowdcomfort-title",
+          "top": 3175.9921875
+        },
+        {
+          "bottom": 4255.3046875,
+          "id": "huge-google-pay-title",
+          "top": 4175.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 0,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "direct-selected-experience",
+    "state": {
+      "current": "Selected experience",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 4068.1953125,
+        "top": 4000,
+        "zIndex": "2"
+      },
+      "hash": "#selected-experience",
+      "headings": [
+        {
+          "bottom": 567.9931640625,
+          "id": "opening-title",
+          "top": 313.7900390625
+        },
+        {
+          "bottom": 581.5009765625,
+          "id": "selected-experience",
+          "top": 354.7041015625
+        },
+        {
+          "bottom": 1334.6171875,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": 1175.9921875
+        },
+        {
+          "bottom": 2255.3046875,
+          "id": "crowdcomfort-title",
+          "top": 2175.9921875
+        },
+        {
+          "bottom": 3255.3046875,
+          "id": "huge-google-pay-title",
+          "top": 3175.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 1000,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "direct-crowdcomfort-via-vanhack-title",
+    "state": {
+      "current": "CrowdComfort via VanHack",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 3013.1953125,
+        "top": 2945,
+        "zIndex": "2"
+      },
+      "hash": "#crowdcomfort-via-vanhack-title",
+      "headings": [
+        {
+          "bottom": -487.0068359375,
+          "id": "opening-title",
+          "top": -741.2099609375
+        },
+        {
+          "bottom": -473.4990234375,
+          "id": "selected-experience",
+          "top": -700.2958984375
+        },
+        {
+          "bottom": 279.6171875,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 1200.3046875,
+          "id": "crowdcomfort-title",
+          "top": 1120.9921875
+        },
+        {
+          "bottom": 2200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 2120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0.1196",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.059, 0, 0, 1.059, 0, 8.53335)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 2055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "direct-crowdcomfort-title",
+    "state": {
+      "current": "CrowdComfort",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 2013.1953125,
+        "top": 1945,
+        "zIndex": "2"
+      },
+      "hash": "#crowdcomfort-title",
+      "headings": [
+        {
+          "bottom": -1487.0068359375,
+          "id": "opening-title",
+          "top": -1741.2099609375
+        },
+        {
+          "bottom": -1473.4990234375,
+          "id": "selected-experience",
+          "top": -1700.2958984375
+        },
+        {
+          "bottom": -720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "crowdcomfort-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 1200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 1120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.1196",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.059, 0, 0, 1.059, 0, 8.53335)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "direct-huge-google-pay-title",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "direct-unknown",
+    "state": {
+      "current": "Home",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 5068.1953125,
+        "top": 5000,
+        "zIndex": "2"
+      },
+      "hash": "#unknown",
+      "headings": [
+        {
+          "bottom": 583.9921875,
+          "id": "opening-title",
+          "top": 329.7890625
+        },
+        {
+          "bottom": 613.5,
+          "id": "selected-experience",
+          "top": 386.703125
+        },
+        {
+          "bottom": 2334.6171875,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": 2175.9921875
+        },
+        {
+          "bottom": 3255.3046875,
+          "id": "crowdcomfort-title",
+          "top": 3175.9921875
+        },
+        {
+          "bottom": 4255.3046875,
+          "id": "huge-google-pay-title",
+          "top": 4175.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.06, 0, 0, 1.06, 0, 9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.09, 0, 0, 1.09, 17.28, 18.06)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 0,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "reload-huge",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "menu-overlap-dismiss",
+    "before": {
+      "current": "CrowdComfort",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1813.1953125,
+        "top": 1745,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -1687.0068359375,
+          "id": "opening-title",
+          "top": -1941.2099609375
+        },
+        {
+          "bottom": -1673.4990234375,
+          "id": "selected-experience",
+          "top": -1900.2958984375
+        },
+        {
+          "bottom": -920.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1079.0078125
+        },
+        {
+          "bottom": 0.3046875,
+          "id": "crowdcomfort-title",
+          "top": -79.0078125
+        },
+        {
+          "bottom": 1000.3046875,
+          "id": "huge-google-pay-title",
+          "top": 920.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.038, 0, 0, 1.038, 0, -2.30265)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0574, 0, 0, 1.0574, 1.3248, 0.402738)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0881, 0, 0, 1.0881, -4.29984, -2.22589)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.5543",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0555, 0, 0, 1.0555, 0, 6.72735)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.5469",
+              "transform": "matrix(1.0872, 0, 0, 1.0872, 15.8962, 16.5285)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3255,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    "state": {
+      "current": "CrowdComfort",
+      "focus": "Menu",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1813.1953125,
+        "top": 1745,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -1687.0068359375,
+          "id": "opening-title",
+          "top": -1941.2099609375
+        },
+        {
+          "bottom": -1673.4990234375,
+          "id": "selected-experience",
+          "top": -1900.2958984375
+        },
+        {
+          "bottom": -920.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1079.0078125
+        },
+        {
+          "bottom": 0.3046875,
+          "id": "crowdcomfort-title",
+          "top": -79.0078125
+        },
+        {
+          "bottom": 1000.3046875,
+          "id": "huge-google-pay-title",
+          "top": 920.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.038, 0, 0, 1.038, 0, -2.30265)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0574, 0, 0, 1.0574, 1.3248, 0.402738)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0881, 0, 0, 1.0881, -4.29984, -2.22589)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "0.5543",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0555, 0, 0, 1.0555, 0, 6.72735)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.5469",
+              "transform": "matrix(1.0872, 0, 0, 1.0872, 15.8962, 16.5285)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.14, 0, 0, 1.14, 14.4, 27.09)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3255,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    "wrapped": {
+      "current": "CrowdComfort",
+      "focus": "LinkedIn",
+      "modal": true,
+      "overflow": "hidden"
+    }
+  },
+  {
+    "check": "viewport-320",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1229.234375,
+        "top": 1099.453125,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2238.5537109375,
+          "id": "opening-title",
+          "top": -2331.7412109375
+        },
+        {
+          "bottom": -2211.6005859375,
+          "id": "selected-experience",
+          "top": -2312.3974609375
+        },
+        {
+          "bottom": -1704.8515625,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1794.6015625
+        },
+        {
+          "bottom": -724.6171875,
+          "id": "crowdcomfort-title",
+          "top": -769.4921875
+        },
+        {
+          "bottom": 306.09375,
+          "id": "huge-google-pay-title",
+          "top": 216.34375
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.02, 0, 0, 1.02, 0, -2.188)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.64, -2.735)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.28, -4.376)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0.2792",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0209, 0, 0, 1.0209, 0, -1.91942)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.153",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.64, -2.735)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.28, -4.376)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0295, 0, 0, 1.0295, 0, 0.586931)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0432, 0, 0, 1.0432, 0.62656, 1.5956)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0579, 0, 0, 1.0579, 0.54816, 2.65514)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3126,
+      "viewport": [
+        320,
+        740
+      ]
+    }
+  },
+  {
+    "check": "viewport-320-footer",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 740.234375,
+        "top": 610.453125,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2727.5537109375,
+          "id": "opening-title",
+          "top": -2820.7412109375
+        },
+        {
+          "bottom": -2700.6005859375,
+          "id": "selected-experience",
+          "top": -2801.3974609375
+        },
+        {
+          "bottom": -2193.8515625,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -2283.6015625
+        },
+        {
+          "bottom": -1213.6171875,
+          "id": "crowdcomfort-title",
+          "top": -1258.4921875
+        },
+        {
+          "bottom": -182.90625,
+          "id": "huge-google-pay-title",
+          "top": -272.65625
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.02, 0, 0, 1.02, 0, -2.188)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.64, -2.735)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.28, -4.376)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.02, 0, 0, 1.02, 0, -2.188)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.64, -2.735)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.28, -4.376)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0253, 0, 0, 1.0253, 0, -0.647648)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0365, 0, 0, 1.0365, -0.01824, -0.609358)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0481, 0, 0, 1.0481, -0.45504, -1.2034)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3615,
+      "viewport": [
+        320,
+        740
+      ]
+    }
+  },
+  {
+    "check": "viewport-390",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1060.546875,
+        "top": 969.15625,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2052.6083984375,
+          "id": "opening-title",
+          "top": -2145.7958984375
+        },
+        {
+          "bottom": -2026.1005859375,
+          "id": "selected-experience",
+          "top": -2126.8974609375
+        },
+        {
+          "bottom": -1482.8515625,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1572.6015625
+        },
+        {
+          "bottom": -582.609375,
+          "id": "crowdcomfort-title",
+          "top": -627.484375
+        },
+        {
+          "bottom": 261.390625,
+          "id": "huge-google-pay-title",
+          "top": 216.515625
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.02, 0, 0, 1.02, 0, -2.604)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.78, -3.255)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.56, -5.208)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0.2854",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0209, 0, 0, 1.0209, 0, -2.2772)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0.1628",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.78, -3.255)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.56, -5.208)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0285, 0, 0, 1.0285, 0, 0.352191)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0416, 0, 0, 1.0416, 0.57837, 1.28052)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0555, 0, 0, 1.0555, 0.37986, 2.07799)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3076,
+      "viewport": [
+        390,
+        844
+      ]
+    }
+  },
+  {
+    "check": "viewport-390-footer",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 844.046875,
+        "top": 752.65625,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2269.1083984375,
+          "id": "opening-title",
+          "top": -2362.2958984375
+        },
+        {
+          "bottom": -2242.6005859375,
+          "id": "selected-experience",
+          "top": -2343.3974609375
+        },
+        {
+          "bottom": -1699.3515625,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1789.1015625
+        },
+        {
+          "bottom": -799.109375,
+          "id": "crowdcomfort-title",
+          "top": -843.984375
+        },
+        {
+          "bottom": 44.890625,
+          "id": "huge-google-pay-title",
+          "top": 0.015625
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.02, 0, 0, 1.02, 0, -2.604)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.78, -3.255)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.56, -5.208)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.02, 0, 0, 1.02, 0, -2.604)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.03, 0, 0, 1.03, -0.78, -3.255)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -1.56, -5.208)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0266, 0, 0, 1.0266, 0, -0.307923)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0386, 0, 0, 1.0386, 0.22503, 0.100905)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0511, 0, 0, 1.0511, -0.16965, 0.013671)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3292.5,
+      "viewport": [
+        390,
+        844
+      ]
+    }
+  },
+  {
+    "check": "viewport-844",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 824.1171875,
+        "top": 755.921875,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2211.1171875,
+          "id": "opening-title",
+          "top": -2360.1015625
+        },
+        {
+          "bottom": -1766.3984375,
+          "id": "selected-experience",
+          "top": -1899.3203125
+        },
+        {
+          "bottom": -1351.078125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1444.046875
+        },
+        {
+          "bottom": -560.8671875,
+          "id": "crowdcomfort-title",
+          "top": -607.3515625
+        },
+        {
+          "bottom": 167.546875,
+          "id": "huge-google-pay-title",
+          "top": 121.0625
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 2543.5,
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  },
+  {
+    "check": "viewport-844-footer",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 434.1171875,
+        "top": 365.921875,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2601.1171875,
+          "id": "opening-title",
+          "top": -2750.1015625
+        },
+        {
+          "bottom": -2156.3984375,
+          "id": "selected-experience",
+          "top": -2289.3203125
+        },
+        {
+          "bottom": -1741.078125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1834.046875
+        },
+        {
+          "bottom": -950.8671875,
+          "id": "crowdcomfort-title",
+          "top": -997.3515625
+        },
+        {
+          "bottom": -222.453125,
+          "id": "huge-google-pay-title",
+          "top": -268.9375
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 2933.5,
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  },
+  {
+    "check": "short-landscape-native-bottom",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 390.1171875,
+        "top": 321.921875,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2645.1171875,
+          "id": "opening-title",
+          "top": -2794.1015625
+        },
+        {
+          "bottom": -2200.3984375,
+          "id": "selected-experience",
+          "top": -2333.3203125
+        },
+        {
+          "bottom": -1785.078125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1878.046875
+        },
+        {
+          "bottom": -994.8671875,
+          "id": "crowdcomfort-title",
+          "top": -1041.3515625
+        },
+        {
+          "bottom": -266.453125,
+          "id": "huge-google-pay-title",
+          "top": -312.9375
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 2977.5,
+      "viewport": [
+        844,
+        390
+      ]
+    }
+  },
+  {
+    "check": "before-preference",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "live-reduced",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -3374.0078125,
+          "id": "opening-title",
+          "top": -3628.2109375
+        },
+        {
+          "bottom": -2473.5,
+          "id": "selected-experience",
+          "top": -2700.296875
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3958,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "live-enhanced",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "initial-reduced",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -3374.0078125,
+          "id": "opening-title",
+          "top": -3628.2109375
+        },
+        {
+          "bottom": -2473.5,
+          "id": "selected-experience",
+          "top": -2700.296875
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 3958,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "desktop-200",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1982.6015625,
+        "top": 1776.8046875,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -4703.625,
+          "id": "opening-title",
+          "top": -4965.703125
+        },
+        {
+          "bottom": -3853.234375,
+          "id": "selected-experience",
+          "top": -4080.03125
+        },
+        {
+          "bottom": -3053.328125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -3232.84375
+        },
+        {
+          "bottom": -1251.234375,
+          "id": "crowdcomfort-title",
+          "top": -1340.9921875
+        },
+        {
+          "bottom": 418.859375,
+          "id": "huge-google-pay-title",
+          "top": 329.1015625
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 5443.5,
+      "viewport": [
+        1440,
+        1000
+      ]
+    }
+  },
+  {
+    "check": "mobile-200",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "huge-google-pay-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 3878.453125,
+        "top": 3466.265625,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -10678.1796875,
+          "id": "opening-title",
+          "top": -10957.71875
+        },
+        {
+          "bottom": -9076.4140625,
+          "id": "selected-experience",
+          "top": -9479.6015625
+        },
+        {
+          "bottom": -7564.2734375,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -8102.8203125
+        },
+        {
+          "bottom": -3572.390625,
+          "id": "crowdcomfort-title",
+          "top": -3841.6640625
+        },
+        {
+          "bottom": 382.84375,
+          "id": "huge-google-pay-title",
+          "top": 23.8125
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 11992.5,
+      "viewport": [
+        320,
+        740
+      ]
+    }
+  },
+  {
+    "check": "mobile-200-footer",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "huge-google-pay-title",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 739.953125,
+        "top": 327.765625,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -13816.6796875,
+          "id": "opening-title",
+          "top": -14096.21875
+        },
+        {
+          "bottom": -12214.9140625,
+          "id": "selected-experience",
+          "top": -12618.1015625
+        },
+        {
+          "bottom": -10702.7734375,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -11241.3203125
+        },
+        {
+          "bottom": -6710.890625,
+          "id": "crowdcomfort-title",
+          "top": -6980.1640625
+        },
+        {
+          "bottom": -2755.65625,
+          "id": "huge-google-pay-title",
+          "top": -3114.6875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "static",
+      "overflow": false,
+      "pins": 0,
+      "scenes": [
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "none"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "none"
+            }
+          ],
+          "position": "absolute",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 15131,
+      "viewport": [
+        320,
+        740
+      ]
+    }
+  },
+  {
+    "check": "image-failure-distant",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    "backgrounds": [
+      "url(\"http://127.0.0.1:5175/qa-deliberately-missing-distant.webp\")",
+      "url(\"http://127.0.0.1:5175/images/international-city-architecture.webp\")",
+      "url(\"http://127.0.0.1:5175/images/international-city-foreground.webp\")"
+    ]
+  },
+  {
+    "check": "image-failure-architecture",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    "backgrounds": [
+      "url(\"http://127.0.0.1:5175/images/international-city-distant.webp\")",
+      "url(\"http://127.0.0.1:5175/qa-deliberately-missing-architecture.webp\")",
+      "url(\"http://127.0.0.1:5175/images/international-city-foreground.webp\")"
+    ]
+  },
+  {
+    "check": "image-failure-foreground",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    "backgrounds": [
+      "url(\"http://127.0.0.1:5175/images/international-city-distant.webp\")",
+      "url(\"http://127.0.0.1:5175/images/international-city-architecture.webp\")",
+      "url(\"http://127.0.0.1:5175/qa-deliberately-missing-foreground.webp\")"
+    ]
+  },
+  {
+    "check": "image-failure-all",
+    "state": {
+      "current": "Huge / Google Pay",
+      "focus": "\n    IVANSIACHOQUEMenuSki",
+      "footer": {
+        "background": "rgb(10, 18, 26)",
+        "bottom": 1013.1953125,
+        "top": 945,
+        "zIndex": "2"
+      },
+      "hash": "#huge-google-pay-title",
+      "headings": [
+        {
+          "bottom": -2487.0068359375,
+          "id": "opening-title",
+          "top": -2741.2099609375
+        },
+        {
+          "bottom": -2473.4990234375,
+          "id": "selected-experience",
+          "top": -2700.2958984375
+        },
+        {
+          "bottom": -1720.3828125,
+          "id": "crowdcomfort-via-vanhack-title",
+          "top": -1879.0078125
+        },
+        {
+          "bottom": -799.6953125,
+          "id": "crowdcomfort-title",
+          "top": -879.0078125
+        },
+        {
+          "bottom": 200.3046875,
+          "id": "huge-google-pay-title",
+          "top": 120.9921875
+        },
+        {
+          "bottom": 0,
+          "id": "section-menu-title",
+          "top": 0
+        }
+      ],
+      "mode": "enhanced",
+      "overflow": false,
+      "pins": 1,
+      "scenes": [
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-via-vanhack-title"
+        },
+        {
+          "opacity": "0",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.025, 0, 0, 1.025, 0, -9.03)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "0",
+              "transform": "matrix(1.04, 0, 0, 1.04, -7.2, -9.03)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "0",
+              "transform": "matrix(1.06, 0, 0, 1.06, -14.4, -18.06)"
+            }
+          ],
+          "position": "fixed",
+          "section": "crowdcomfort-title"
+        },
+        {
+          "opacity": "1",
+          "planes": [
+            {
+              "depth": "distant",
+              "opacity": "1",
+              "transform": "matrix(1.0415, 0, 0, 1.0415, 0, -0.49665)"
+            },
+            {
+              "depth": "architecture",
+              "opacity": "1",
+              "transform": "matrix(1.0634, 0, 0, 1.0634, 4.23792, 3.62825)"
+            },
+            {
+              "depth": "foreground",
+              "opacity": "1",
+              "transform": "matrix(1.0992, 0, 0, 1.0992, -0.29952, 4.04454)"
+            }
+          ],
+          "position": "fixed",
+          "section": "huge-google-pay-title"
+        }
+      ],
+      "scroll": 4055,
+      "viewport": [
+        1440,
+        1000
+      ]
+    },
+    "backgrounds": [
+      "url(\"http://127.0.0.1:5175/qa-deliberately-missing-all.webp\")",
+      "url(\"http://127.0.0.1:5175/qa-deliberately-missing-all.webp\")",
+      "url(\"http://127.0.0.1:5175/qa-deliberately-missing-all.webp\")"
+    ]
+  }
+]

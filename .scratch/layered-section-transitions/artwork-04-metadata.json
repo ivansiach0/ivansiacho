@@ -1,0 +1,32 @@
+[
+  {
+    "path": "public/images/international-city-distant.webp",
+    "sourceWidth": 1671,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "transparentPixels": 0,
+    "bytes": 271044
+  },
+  {
+    "path": "public/images/international-city-architecture.webp",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "transparentPixels": 1158163,
+    "bytes": 211626
+  },
+  {
+    "path": "public/images/international-city-foreground.webp",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "transparentPixels": 1231627,
+    "bytes": 195536
+  }
+]
