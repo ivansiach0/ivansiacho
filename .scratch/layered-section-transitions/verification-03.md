@@ -100,5 +100,6 @@ the approved rendered-browser verification boundary.
 
 ## Review and publication
 
-Standards/Spec review and draft PR publication are pending. No automatic merge
-or deployment is included.
+Independent Standards and Spec reviews completed with zero findings; see
+[review-03.md](review-03.md). Draft PR publication is tracked separately on the
+ticket. No automatic merge or deployment is included.
