@@ -3,13 +3,13 @@ import { globalStyle, style } from '@vanilla-extract/css';
 const mobile = 'screen and (max-width: 700px)';
 
 export const chapter = style({
-  position: 'relative', isolation: 'isolate', zIndex: 1, background: '#0a121a',
+  position: 'relative', background: '#0a121a',
   padding: 'clamp(4rem, 9vw, 9rem) clamp(1.5rem, 5vw, 5.5rem) 2rem',
   minHeight: '100svh', overflowWrap: 'anywhere',
   selectors: { '&[data-chapter-motion="layered"]': { background: 'transparent' } },
 });
 export const artwork = style({
-  position: 'absolute', inset: 0, zIndex: -1, overflow: 'hidden', pointerEvents: 'none', background: '#0a121a',
+  position: 'absolute', inset: 0, zIndex: 0, overflow: 'hidden', pointerEvents: 'none', background: '#0a121a',
   selectors: {
     [`${chapter}[data-chapter-motion="layered"] &`]: {
       position: 'fixed', top: 'var(--chapter-scene-top, 0px)',
@@ -27,6 +27,8 @@ export const shade = style({
   '@media': { 'screen and (max-width: 1100px)': { background: 'linear-gradient(rgba(10,18,26,.88), rgba(10,18,26,.94))' } },
 });
 export const content = style({
+  // Text from both chapters stays above overlapping decorative scenes.
+  position: 'relative', zIndex: 2,
   width: 'min(100%, 39rem)',
   '@media': { 'screen and (min-width: 1101px)': { maxWidth: '55%' } },
 });
@@ -48,6 +50,7 @@ export const technologies = style({
   color: '#d5e9b9', fontSize: '.875rem', lineHeight: 1.6,
 });
 export const disclosure = style({
+  position: 'relative', zIndex: 2,
   color: '#bac5ca', background: '#0a121a', width: 'fit-content', maxWidth: '100%',
   fontSize: '.875rem', lineHeight: 1.6, marginTop: '5rem', padding: '.5rem .75rem',
 });

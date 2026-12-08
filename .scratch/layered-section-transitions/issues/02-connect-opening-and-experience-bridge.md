@@ -14,7 +14,7 @@ pause, readable overview, and direct routes into the first Professional chapter.
 
 **Review baseline:** c6fb253dd7fe363bca3d4479b6027d654875f440 (merge of PR #8; recorded before implementation).
 
-**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/9 (draft; not merged).
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/9 (merged into main).
 
 ## Acceptance criteria
 
@@ -48,3 +48,6 @@ pause, readable overview, and direct routes into the first Professional chapter.
   zero Spec findings. Published draft PR #9 and attached it to the chat.
   Local acceptance is complete; remote integration remains pending. The two
   temporary QA servers were stopped without using the user's port 5173.
+
+- Integration update: verified merge cb5c1d0 on remote main before beginning
+  ticket 03. The agent did not merge the PR.

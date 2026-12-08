@@ -83,6 +83,11 @@ export function Opening() {
           ]}
           technologies={['React', 'TypeScript', 'MUI', 'MobX', 'Python / Flask']}
           artwork="/images/building-operations.webp"
+          layers={{
+            distant: '/images/building-operations-distant.webp',
+            architecture: '/images/building-operations-architecture.webp',
+            foreground: '/images/building-operations-foreground.webp',
+          }}
         />
         <ProfessionalChapter
           id="huge-google-pay"
