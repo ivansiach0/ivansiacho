@@ -8,13 +8,13 @@ content and a coherent end of the existing journey into the footer.
 
 **Blocked by:** 03 — Connect the CrowdComfort chapters (integrated outgoing CrowdComfort scene).
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** feat/layered-section-transitions-04-huge-google-pay
 
 **Review baseline:** 0a9479638df274bd989c78a57f09ed32a8935b63 (PR #10 merge).
 
-**Pull request:** Not published.
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/11 (draft; not merged).
 
 ## Acceptance criteria
 
@@ -30,7 +30,7 @@ content and a coherent end of the existing journey into the footer.
 - [x] Menu opening/dismissal during the transition preserves focus, reading position, and scroll locking. Skip animation and header contacts remain usable.
 - [x] Individual layer failures and complete artwork failure retain readable content and usable navigation. Repeated resize/remounts leave no duplicate artifacts, stale styles, or application errors.
 - [x] Record behavior-based browser evidence and limitations, including the complete currently integrated journey in both directions. TypeScript, production build, and served-build smoke checks pass. This regression check supplements each ticket's own verification.
-- [ ] Record the ticket branch and fixed baseline before implementation, resolve Standards and Spec findings, and publish one draft PR with its URL recorded. Do not merge or deploy automatically.
+- [x] Record the ticket branch and fixed baseline before implementation, resolve Standards and Spec findings, and publish one draft PR with its URL recorded. Do not merge or deploy automatically.
 
 ## Comments
 
@@ -44,3 +44,9 @@ content and a coherent end of the existing journey into the footer.
 
 - Local implementation and browser checks complete; see [verification](../verification-04.md).
   Independent review and draft PR publication are pending.
+
+- Completion update: [review-04.md](../review-04.md) records zero findings on
+  both Standards and Spec. Published draft PR #11 and attached it to the chat.
+  All four feature tickets are locally complete and reviewed; this final PR's
+  remote integration remains pending. Temporary QA servers were stopped without
+  using the user's development port 5173. No new feature was started.

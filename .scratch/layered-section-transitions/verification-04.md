@@ -110,3 +110,7 @@ consistent with the approved rendered-browser behavior boundary.
 Independent Standards and Spec reviews completed with zero findings; see
 [review-04.md](review-04.md). Draft PR publication is tracked separately on the
 ticket. No automatic merge or deployment is part of this work.
+
+Publication update: [draft PR #11](https://github.com/ivansiach0/ivansiacho/pull/11)
+is published and attached to the chat. It remains unmerged. Both temporary QA
+servers were stopped; the user's port 5173 was not used.
