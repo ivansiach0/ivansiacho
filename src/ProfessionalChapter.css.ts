@@ -25,6 +25,8 @@ export const period = style({ color: '#d5e9b9', fontSize: '.875rem', lineHeight:
 export const heading = style({
   fontSize: 'clamp(2.75rem, 5.4vw, 5.25rem)', lineHeight: 1.02, fontWeight: 400, letterSpacing: '-.055em',
   maxWidth: '10em',
+  scrollMarginTop: 'var(--focus-offset, 1.5rem)',
+  selectors: { '&:focus-visible': { outline: '2px solid #d5e9b9', outlineOffset: '8px' } },
 });
 export const role = style({ color: '#d5e9b9', fontFamily: 'Georgia, "Times New Roman", serif', fontStyle: 'italic', fontSize: '1.5rem', lineHeight: 1.4, marginTop: '1.25rem' });
 export const introduction = style({ fontSize: '1.25rem', lineHeight: 1.65, marginTop: '2.5rem' });

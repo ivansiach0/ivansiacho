@@ -77,6 +77,8 @@ export const eyebrow = style({
   letterSpacing: '.045em', marginBottom: '1.5rem', '@media': { [mobile]: { maxWidth: '18rem' } },
 });
 export const name = style({
+  scrollMarginTop: 'var(--focus-offset, 1.5rem)',
+  selectors: { '&:focus-visible': { outline: `2px solid ${accent}`, outlineOffset: '8px' } },
   maxWidth: '100%', fontSize: 'clamp(4.5rem, 9.7vw, 9rem)', lineHeight: '.91', fontWeight: 500,
   letterSpacing: '-.065em', marginLeft: '-.055em', marginBottom: '2rem', overflowWrap: 'anywhere',
   '@media': { [mobile]: { fontSize: 'clamp(3.2rem, 12.5vw, 5.5rem)', marginBottom: '1.75rem' } },

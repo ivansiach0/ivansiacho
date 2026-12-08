@@ -19,6 +19,12 @@ the viewport and reduced motion is not preferred. Otherwise both sections remain
 in static document flow. Skip animation jumps to the bridge and moves focus there;
 email and LinkedIn remain outside the fading content.
 
+Menu opens accessible section navigation with direct links to Home, Selected
+experience, and the three Professional chapters. Close or Escape returns to the
+reading position; choosing a section focuses its heading. Section fragments
+support sharing, reloads, and browser Back/Forward. The first navigation ticket
+uses an immediate panel; current-section indication and transitions follow later.
+
 The development server uses port 5173 and fails if that port is occupied.
 Stop the process listening on that port on macOS or Linux:
 
@@ -44,4 +50,6 @@ failure. Checks target rendered behavior rather than static-markup unit tests.
 
 Read `AGENTS.md` for the feature workflow, language rules, and documentation
 pointers. The current specification is `.scratch/opening-transition/spec.md`.
+Section navigation is specified in `.scratch/section-navigation/spec.md`, with
+ticket 01 browser evidence and verification in the same feature directory.
 No external deployment is configured.

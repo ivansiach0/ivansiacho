@@ -1,0 +1,793 @@
+[
+  {
+    "label": "reverse-tab-wrap",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "1",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 0
+  },
+  {
+    "label": "forward-tab-wrap",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "focus": "Close",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "1",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 0
+  },
+  {
+    "label": "escape-dismissal",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "focus": "Menu",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "select-huge",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "huge-google-pay-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "huge-google-pay-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 4055
+  },
+  {
+    "label": "select-CrowdComfort",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "crowdcomfort-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3055
+  },
+  {
+    "label": "select-CrowdComfort via VanHack",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-via-vanhack-title",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "crowdcomfort-via-vanhack-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 2055
+  },
+  {
+    "label": "select-Selected experience",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 354.7041015625
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "select-Home",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 329.7890625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "back-to-bridge",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 354.7041015625
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "back-to-recent-chapter",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-via-vanhack-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1603
+  },
+  {
+    "label": "forward-to-bridge",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "crowdcomfort-via-vanhack-title",
+        "top": 1175.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "settled-forward",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 354.7041015625
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "reload-bridge",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "direct-reload-home",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "direct-reload-crowdcomfort-via-vanhack-title",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-via-vanhack-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 2055
+  },
+  {
+    "label": "direct-reload-crowdcomfort-title",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3055
+  },
+  {
+    "label": "direct-reload-huge-google-pay-title",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 4055
+  },
+  {
+    "label": "before-dismissal",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 4068
+  },
+  {
+    "label": "last-link-tab-wrap",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": -3519,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 3616
+  },
+  {
+    "label": "locked-background",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": -3519,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 3616
+  },
+  {
+    "label": "close-restores-reading-position",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "Menu",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3616
+  },
+  {
+    "label": "unknown-fragment",
+    "url": "http://127.0.0.1:5175/#unrecognized-section",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 329.7890625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "before-fixed-lock",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "huge-google-pay-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "huge-google-pay-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 4055
+  },
+  {
+    "label": "fixed-lock-open",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "Close",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 3603
+  },
+  {
+    "label": "fixed-lock-dismissed",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "Menu",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3603
+  },
+  {
+    "label": "coordinate-lock-before",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "huge-google-pay-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "huge-google-pay-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 4055
+  },
+  {
+    "label": "coordinate-lock-open",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "Close",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 4055
+  },
+  {
+    "label": "coordinate-lock-after",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "Menu",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 4055
+  },
+  {
+    "label": "explicit-reverse-wrap",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "LinkedIn",
+    "headerBottom": 193,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 2126
+  },
+  {
+    "label": "explicit-forward-wrap",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "Close",
+    "headerBottom": 193,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": true,
+    "overflow": "hidden",
+    "scroll": 2126
+  },
+  {
+    "label": "mobile-select-crowdcomfort",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-title",
+    "headerBottom": 193,
+    "heading": [
+      {
+        "id": "crowdcomfort-title",
+        "top": 217.0078125
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 2139.5
+  },
+  {
+    "label": "reduced-motion-bridge",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 193,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 217.1015625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 662.5
+  },
+  {
+    "label": "reduced-motion-home",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "1",
+    "focus": "opening-title",
+    "headerBottom": 193,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 329.2578125
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "short-static-huge",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "huge-google-pay-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "huge-google-pay-title",
+        "top": 121.0625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 2543.5
+  },
+  {
+    "label": "manual-scroll-keeps-url",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "huge-google-pay-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "huge-google-pay-title",
+        "top": 320.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3855
+  },
+  {
+    "label": "history-dismisses-panel",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "crowdcomfort-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3055
+  },
+  {
+    "label": "history-back-0",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-via-vanhack-title",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "crowdcomfort-via-vanhack-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 2055
+  },
+  {
+    "label": "history-back-1",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 354.7041015625
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "history-back-2",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 329.7890625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "history-back-3",
+    "url": "http://127.0.0.1:5175/",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 329.7890625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "history-forward-0",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 329.7890625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "history-forward-1",
+    "url": "http://127.0.0.1:5175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 354.7041015625
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "history-forward-2",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-via-vanhack-title",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "crowdcomfort-via-vanhack-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 2055
+  },
+  {
+    "label": "history-forward-3",
+    "url": "http://127.0.0.1:5175/#crowdcomfort-title",
+    "bridgeOpacity": "1",
+    "focus": "crowdcomfort-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "crowdcomfort-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3055
+  },
+  {
+    "label": "history-forward-4",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "huge-google-pay-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "huge-google-pay-title",
+        "top": 120.9921875
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 4055
+  },
+  {
+    "label": "repeated-dismissal",
+    "url": "http://127.0.0.1:5175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "Menu",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 2699
+  },
+  {
+    "label": "opening-mid-regression",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 205.7551727294922
+      }
+    ],
+    "nameOpacity": "0.8333",
+    "open": false,
+    "overflow": "",
+    "scroll": 216
+  },
+  {
+    "label": "opening-reverse-regression",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 208.421875
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  },
+  {
+    "label": "skip-regression",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 231.0244140625
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 720
+  },
+  {
+    "label": "production-direct-bridge",
+    "url": "http://127.0.0.1:4175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 720
+  },
+  {
+    "label": "production-select-huge",
+    "url": "http://127.0.0.1:4175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "huge-google-pay-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "huge-google-pay-title",
+        "top": 121.2109375
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3196
+  },
+  {
+    "label": "production-reload-huge",
+    "url": "http://127.0.0.1:4175/#huge-google-pay-title",
+    "bridgeOpacity": "1",
+    "focus": "\n    IVANSIACHOQUEMenuSkip animationGet ",
+    "headerBottom": 97,
+    "heading": [],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 3196
+  },
+  {
+    "label": "production-home",
+    "url": "http://127.0.0.1:4175/#home",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 208.421875
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
+  }
+]

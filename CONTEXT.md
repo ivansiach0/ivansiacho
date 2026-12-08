@@ -53,3 +53,8 @@ _Avoid_: Loading sequence, automatic intro
 The visitor action that goes directly to the Experience bridge without requiring
 the Opening transition's animated progression.
 _Avoid_: Skip content, skip portfolio
+
+**Section navigation**:
+The portfolio's set of direct destinations for the Opening, Experience bridge,
+and individual Professional chapters.
+_Avoid_: Chapter index, case-study navigation

@@ -7,6 +7,7 @@ gsap.registerPlugin(ScrollTrigger);
 
 export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
   const skip = useRef<(() => void) | null>(null);
+  const reveal = useRef<((id: string, focus: boolean) => void) | null>(null);
 
   useLayoutEffect(() => {
     const root = page.current!;
@@ -16,7 +17,6 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
     const content = root.querySelector<HTMLElement>('[data-opening-content]')!;
     const bridge = root.querySelector<HTMLElement>('[data-experience-bridge]')!;
     const bridgeContent = root.querySelector<HTMLElement>('[data-bridge-content]')!;
-    const destination = root.querySelector<HTMLElement>('#selected-experience')!;
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
     let context: gsap.Context | undefined;
     let timeline: gsap.core.Timeline | undefined;
@@ -123,16 +123,22 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
       frame = requestAnimationFrame(rebuild);
     };
 
-    skip.current = () => {
-      if (trigger && timeline) {
+    reveal.current = (id, focus) => {
+      const heading = id === 'home' ? root.querySelector<HTMLElement>('#opening-title')! : document.getElementById(id);
+      if (!heading) return;
+      if (id === 'home') {
+        window.scrollTo({ top: 0, behavior: 'instant' });
+        timeline?.progress(0);
+      } else if (id === 'selected-experience' && trigger && timeline) {
         window.scrollTo({ top: trigger.end, behavior: 'instant' });
         timeline.progress(1);
-        ScrollTrigger.update();
       } else {
-        destination.scrollIntoView({ block: 'start', behavior: 'instant' });
+        heading.scrollIntoView({ block: 'start', behavior: 'instant' });
       }
-      destination.focus({ preventScroll: true });
+      ScrollTrigger.update();
+      if (focus) heading.focus({ preventScroll: true });
     };
+    skip.current = () => reveal.current?.('selected-experience', true);
 
     const observer = new ResizeObserver(scheduleRebuild);
     observer.observe(header);
@@ -155,13 +161,16 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
       root.style.removeProperty('--scene-height');
       root.style.removeProperty('--focus-offset');
       skip.current = null;
+      reveal.current = null;
     };
   }, [page]);
 
-  return useCallback((event: MouseEvent<HTMLAnchorElement>) => {
+  const skipAnimation = useCallback((event: MouseEvent<HTMLAnchorElement>) => {
     if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     if (!skip.current) return;
     event.preventDefault();
     skip.current();
   }, []);
+  const revealDestination = useCallback((id: string, focus = true) => reveal.current?.(id, focus), []);
+  return { skipAnimation, revealDestination };
 }
