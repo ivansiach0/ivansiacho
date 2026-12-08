@@ -16,7 +16,7 @@ review of the three layers and their composite before extending the treatment.
 
 **Review baseline:** 0074f23ba10f02efb1134b6f73af1b4139ba98ef
 
-**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/8 (draft; not merged).
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/8 (merged into main).
 
 ## Acceptance criteria
 
@@ -61,3 +61,6 @@ review of the three layers and their composite before extending the treatment.
   findings and one Spec P2 resolved and independently rechecked. Published
   draft PR #8 and attached it to this chat. The ticket is locally complete;
   remote integration remains pending. Other tickets have not been started.
+
+- Integration update: remote main contains merge c6fb253 and ticket 01's final
+  commit. Verified before beginning ticket 02; no merge was performed by the agent.

@@ -1,0 +1,390 @@
+[
+  {
+    "art": {
+      "bottom": 1000,
+      "height": 903,
+      "left": 0,
+      "right": 1440,
+      "top": 97,
+      "width": 1440,
+      "x": 0,
+      "y": 97
+    },
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "14px",
+        "rects": [
+          {
+            "right": 251.96875,
+            "x": 72
+          },
+          {
+            "right": 257.265625,
+            "x": 251.96875
+          },
+          {
+            "right": 257.265625,
+            "x": 251.96875
+          },
+          {
+            "right": 341.859375,
+            "x": 257.265625
+          }
+        ],
+        "text": "Senior Frontend Engineer · UI & Motion"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "139.68px",
+        "rects": [
+          {
+            "right": 292.015625,
+            "x": 64.3203125
+          }
+        ],
+        "text": "Ivan"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "139.68px",
+        "rects": [
+          {
+            "right": 623.21875,
+            "x": 64.3203125
+          }
+        ],
+        "text": "Siachoque"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "29.52px",
+        "rects": [
+          {
+            "right": 403.4296875,
+            "x": 72
+          },
+          {
+            "right": 403.4296875,
+            "x": 403.4296875
+          },
+          {
+            "right": 445.1640625,
+            "x": 72
+          }
+        ],
+        "text": "I build thoughtful interfaces and the systems behind them."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "fontSize": "16px",
+        "rects": [
+          {
+            "right": 465.5703125,
+            "x": 72
+          },
+          {
+            "right": 196.515625,
+            "x": 72
+          }
+        ],
+        "text": "15+ years turning complex challenges into clear, usable web experiences."
+      }
+    ],
+    "viewport": [
+      1440,
+      1000
+    ]
+  },
+  {
+    "art": {
+      "bottom": 740,
+      "height": 547,
+      "left": 0,
+      "right": 320,
+      "top": 193,
+      "width": 320,
+      "x": 0,
+      "y": 193
+    },
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "14px",
+        "rects": [
+          {
+            "right": 203.96875,
+            "x": 24
+          },
+          {
+            "right": 209.265625,
+            "x": 203.96875
+          },
+          {
+            "right": 209.265625,
+            "x": 203.96875
+          },
+          {
+            "right": 293.859375,
+            "x": 209.265625
+          }
+        ],
+        "text": "Senior Frontend Engineer · UI & Motion"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "51.2px",
+        "rects": [
+          {
+            "right": 104.65625,
+            "x": 21.1875
+          }
+        ],
+        "text": "Ivan"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "51.2px",
+        "rects": [
+          {
+            "right": 226.0625,
+            "x": 21.1875
+          }
+        ],
+        "text": "Siachoque"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "22px",
+        "rects": [
+          {
+            "right": 271,
+            "x": 24
+          },
+          {
+            "right": 244.265625,
+            "x": 24
+          },
+          {
+            "right": 76.2734375,
+            "x": 24
+          }
+        ],
+        "text": "I build thoughtful interfaces and the systems behind them."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "fontSize": "16px",
+        "rects": [
+          {
+            "right": 293.046875,
+            "x": 24
+          },
+          {
+            "right": 273.0390625,
+            "x": 24
+          }
+        ],
+        "text": "15+ years turning complex challenges into clear, usable web experiences."
+      }
+    ],
+    "viewport": [
+      320,
+      740
+    ]
+  },
+  {
+    "art": {
+      "bottom": 844,
+      "height": 651,
+      "left": 0,
+      "right": 390,
+      "top": 193,
+      "width": 390,
+      "x": 0,
+      "y": 193
+    },
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "14px",
+        "rects": [
+          {
+            "right": 203.96875,
+            "x": 24
+          },
+          {
+            "right": 209.265625,
+            "x": 203.96875
+          },
+          {
+            "right": 209.265625,
+            "x": 203.96875
+          },
+          {
+            "right": 293.859375,
+            "x": 209.265625
+          }
+        ],
+        "text": "Senior Frontend Engineer · UI & Motion"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "51.2px",
+        "rects": [
+          {
+            "right": 104.65625,
+            "x": 21.1875
+          }
+        ],
+        "text": "Ivan"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "51.2px",
+        "rects": [
+          {
+            "right": 226.0625,
+            "x": 21.1875
+          }
+        ],
+        "text": "Siachoque"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "22px",
+        "rects": [
+          {
+            "right": 271,
+            "x": 24
+          },
+          {
+            "right": 346.1171875,
+            "x": 271
+          },
+          {
+            "right": 226.9921875,
+            "x": 24
+          }
+        ],
+        "text": "I build thoughtful interfaces and the systems behind them."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "fontSize": "16px",
+        "rects": [
+          {
+            "right": 365.9765625,
+            "x": 24
+          },
+          {
+            "right": 200.109375,
+            "x": 24
+          }
+        ],
+        "text": "15+ years turning complex challenges into clear, usable web experiences."
+      }
+    ],
+    "viewport": [
+      390,
+      844
+    ]
+  },
+  {
+    "art": {
+      "bottom": 580.1796875,
+      "height": 483.1796875,
+      "left": 0,
+      "right": 844,
+      "top": 97,
+      "width": 844,
+      "x": 0,
+      "y": 97
+    },
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "14px",
+        "rects": [
+          {
+            "right": 222.1640625,
+            "x": 42.1953125
+          },
+          {
+            "right": 227.4609375,
+            "x": 222.1640625
+          },
+          {
+            "right": 227.4609375,
+            "x": 222.1640625
+          },
+          {
+            "right": 312.0546875,
+            "x": 227.4609375
+          }
+        ],
+        "text": "Senior Frontend Engineer · UI & Motion"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "81.868px",
+        "rects": [
+          {
+            "right": 171.1484375,
+            "x": 37.6953125
+          }
+        ],
+        "text": "Ivan"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "fontSize": "81.868px",
+        "rects": [
+          {
+            "right": 365.2734375,
+            "x": 37.6953125
+          }
+        ],
+        "text": "Siachoque"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "fontSize": "22px",
+        "rects": [
+          {
+            "right": 289.1953125,
+            "x": 42.1953125
+          },
+          {
+            "right": 289.1953125,
+            "x": 289.1953125
+          },
+          {
+            "right": 320.296875,
+            "x": 42.1953125
+          }
+        ],
+        "text": "I build thoughtful interfaces and the systems behind them."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "fontSize": "16px",
+        "rects": [
+          {
+            "right": 435.765625,
+            "x": 42.1953125
+          },
+          {
+            "right": 166.7109375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "15+ years turning complex challenges into clear, usable web experiences."
+      }
+    ],
+    "viewport": [
+      844,
+      390
+    ]
+  }
+]

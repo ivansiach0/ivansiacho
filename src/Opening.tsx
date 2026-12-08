@@ -31,6 +31,7 @@ export function Opening() {
           <section id="home" className={styles.intro} aria-labelledby="opening-title" data-opening-intro>
             <div className={styles.artwork} aria-hidden="true">
               <div className={styles.city} data-opening-city />
+              <div className={styles.rooftop} data-opening-rooftop />
               <div className={styles.figure} data-opening-figure />
               <div className={styles.shade} />
               <div className={styles.veil} data-opening-veil />
