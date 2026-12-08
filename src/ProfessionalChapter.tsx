@@ -25,7 +25,7 @@ export function ProfessionalChapter({ id, company, role, period, introduction, c
       </div>
       <div className={styles.content}>
         <p className={styles.period}>{period}</p>
-        <h2 id={`${id}-title`} className={styles.heading}>{company}</h2>
+        <h2 id={`${id}-title`} tabIndex={-1} className={styles.heading}>{company}</h2>
         <p className={styles.role}>{role}</p>
         <p className={styles.introduction}>{introduction}</p>
         <ul className={styles.contributions}>

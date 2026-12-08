@@ -1,11 +1,14 @@
 import { useRef } from 'react';
 import { useOpeningTransition } from './useOpeningTransition';
 import { ProfessionalChapter } from './ProfessionalChapter';
+import { SectionNavigation } from './SectionNavigation';
+import { useSectionHistory } from './useSectionHistory';
 import * as styles from './Opening.css';
 
 export function Opening() {
   const page = useRef<HTMLDivElement>(null);
-  const skipAnimation = useOpeningTransition(page);
+  const { skipAnimation, revealDestination } = useOpeningTransition(page);
+  const navigate = useSectionHistory(revealDestination);
 
   return (
     <div ref={page} className={styles.page} data-motion="static">
@@ -17,6 +20,7 @@ export function Opening() {
           <span>IVAN<br />SIACHOQUE</span>
         </span>
         <nav className={styles.actions} aria-label="Contact and experience">
+          <SectionNavigation navigate={navigate} />
           <a className={styles.skipLink} href="#selected-experience" onClick={skipAnimation}>Skip animation</a>
           <a className={styles.primaryLink} href="mailto:ivanfernandosia@gmail.com">Get in touch</a>
           <a className={styles.secondaryLink} href="https://www.linkedin.com/in/ivan-siachoque-17491247/">LinkedIn</a>
@@ -24,7 +28,7 @@ export function Opening() {
       </header>
       <main>
         <div className={styles.stage} data-opening-stage>
-          <section className={styles.intro} aria-labelledby="opening-title" data-opening-intro>
+          <section id="home" className={styles.intro} aria-labelledby="opening-title" data-opening-intro>
             <div className={styles.artwork} aria-hidden="true">
               <div className={styles.city} data-opening-city />
               <div className={styles.figure} data-opening-figure />
@@ -33,7 +37,7 @@ export function Opening() {
             </div>
             <div className={styles.copy} data-opening-content>
               <p className={styles.eyebrow} data-opening-copy>Senior Frontend Engineer <span aria-hidden="true">·</span> UI &amp; Motion</p>
-              <h1 id="opening-title" className={styles.name} data-opening-name>Ivan<br />{' '}<span className={styles.surname}>Siachoque</span></h1>
+              <h1 id="opening-title" tabIndex={-1} className={styles.name} data-opening-name>Ivan<br />{' '}<span className={styles.surname}>Siachoque</span></h1>
               <p className={styles.introduction} data-opening-copy>I build thoughtful interfaces<br className={styles.desktopBreak} /> and the systems behind them.</p>
               <p className={styles.experience} data-opening-copy>15+ years turning complex challenges into clear, usable web experiences.</p>
             </div>
