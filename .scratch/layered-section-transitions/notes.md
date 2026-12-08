@@ -75,7 +75,11 @@ connection on its recorded branch from c6fb253. Verification and both review
 axes passed with zero findings. PR #9 is merged into main (verified at cb5c1d0 before ticket 03):
 https://github.com/ivansiach0/ivansiacho/pull/9
 
-Ticket 03 implements the layered CrowdComfort scene and chapter connection on
-its recorded branch from cb5c1d0. Local browser verification is complete; review
-and draft PR publication are pending. Ticket 04 has not started. See each ticket,
-artwork record and verification report for evidence.
+Ticket 03 completes the layered CrowdComfort scene and chapter connection on
+its recorded branch from cb5c1d0. Verification and independent Standards/Spec
+reviews passed with zero findings. Draft PR #10 is published but not merged:
+https://github.com/ivansiach0/ivansiacho/pull/10
+
+Ticket 04 has not started and waits for ticket 03 integration before branching
+from the current main. See each ticket, artwork record, review and verification
+report for evidence.

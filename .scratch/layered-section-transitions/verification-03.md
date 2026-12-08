@@ -103,3 +103,7 @@ the approved rendered-browser verification boundary.
 Independent Standards and Spec reviews completed with zero findings; see
 [review-03.md](review-03.md). Draft PR publication is tracked separately on the
 ticket. No automatic merge or deployment is included.
+
+Publication update: [draft PR #10](https://github.com/ivansiach0/ivansiacho/pull/10)
+is published and attached to the chat. It remains unmerged. Both temporary QA
+servers were stopped; the user's port 5173 was not used.

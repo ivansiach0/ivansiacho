@@ -8,13 +8,13 @@ distinction between the two professional relationships and their readable text.
 
 **Blocked by:** 01 — Layer CrowdComfort via VanHack (reviewed visual direction and outgoing layered scene).
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** feat/layered-section-transitions-03-crowdcomfort-chapters
 
 **Review baseline:** cb5c1d0561b2dafa12d15db7c1fd3fc27cbf5ae4 (PR #9 merge).
 
-**Pull request:** Not published.
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/10 (draft; not merged).
 
 ## Acceptance criteria
 
@@ -30,7 +30,7 @@ distinction between the two professional relationships and their readable text.
 - [x] Menu dismissal during the connection preserves scroll lock release, reading position, and focus restoration. Skip animation and both contact actions remain usable.
 - [x] Individual layer failures and complete artwork failure retain readable content and navigation. Resizing/remounting leaves no duplicate animation artifacts, stale styles, or application errors.
 - [x] Record behavior-based browser evidence and verification limits. TypeScript, production build, and served-build smoke checks pass, with prior integrated connections rechecked.
-- [ ] Record the ticket branch and fixed baseline before implementation, resolve Standards and Spec findings, and publish one draft PR with its URL recorded. Do not merge automatically.
+- [x] Record the ticket branch and fixed baseline before implementation, resolve Standards and Spec findings, and publish one draft PR with its URL recorded. Do not merge automatically.
 
 ## Comments
 
@@ -42,3 +42,8 @@ distinction between the two professional relationships and their readable text.
 
 - Local implementation and browser checks complete; see [verification](../verification-03.md).
   Independent review and draft PR publication are pending.
+
+- Completion update: [review-03.md](../review-03.md) records zero findings on
+  both Standards and Spec. Published draft PR #10 and attached it to the chat.
+  Local acceptance is complete; remote integration remains pending. Temporary
+  QA servers were stopped without using the user's development port 5173.
