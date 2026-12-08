@@ -99,6 +99,7 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
       }
 
       root.dataset.motion = 'enhanced';
+      const mobile = width <= 700;
       context = gsap.context(() => {
         timeline = gsap.timeline({
           defaults: { ease: 'none' },
@@ -113,8 +114,11 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
         });
         timeline
           .set(bridge, { opacity: 0, y: 32, pointerEvents: 'none' })
-          .fromTo('[data-opening-city]', { scale: 1.1 }, { scale: 1, duration: 1 }, 0)
-          .fromTo('[data-opening-figure]', { scale: 1.04, transformOrigin: '100% 100%' }, { scale: 1, duration: 1 }, 0)
+          .fromTo('[data-opening-city]', { scale: mobile ? 1.035 : 1.1 }, { scale: mobile ? 1.01 : 1.025, duration: 1 }, 0)
+          .fromTo('[data-opening-rooftop]', { scale: mobile ? 1.03 : 1.075, xPercent: mobile ? 0.2 : 0.5, yPercent: mobile ? 0.25 : 0.5 }, { scale: mobile ? 1.01 : 1.025, xPercent: mobile ? -0.1 : -0.3, yPercent: mobile ? -0.25 : -0.6, duration: 0.8 }, 0.08)
+          .fromTo('[data-opening-figure]', { scale: mobile ? 1.02 : 1.04, transformOrigin: '100% 100%' }, { scale: 1, duration: 0.65 }, 0.12)
+          .to('[data-opening-figure]', { opacity: 0, duration: 0.24 }, 0.42)
+          .to('[data-opening-rooftop]', { opacity: 0, duration: 0.22 }, 0.5)
           .to('[data-opening-copy]', { opacity: 0, y: -12, duration: 0.25 }, 0.1)
           .to('[data-opening-name]', { opacity: 0, y: -16, duration: 0.3 }, 0.25)
           .to('[data-opening-veil]', { opacity: 1, duration: 0.45 }, 0.4)

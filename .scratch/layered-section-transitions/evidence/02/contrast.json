@@ -1,0 +1,165 @@
+{
+  "method": "Conservative white-artwork bound below the least authored horizontal shade opacity across rendered text ranges. Ignore additional vertical shade and veils. Apply large-text3:1 and normal-text4.5:1. Intermediate widths now use the same minimum0.76 shade as mobile; geometry input predates that shade-only change.",
+  "results": [
+    {
+      "width": 1440,
+      "surfaces": [
+        {
+          "text": "Senior Frontend Engineer · UI & Motion",
+          "fontSize": "14px",
+          "minimumContrast": 11.827604250283361,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "text": "Ivan",
+          "fontSize": "139.68px",
+          "minimumContrast": 14.248692761139178,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "Siachoque",
+          "fontSize": "139.68px",
+          "minimumContrast": 6.187071023316139,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "I build thoughtful interfaces and the systems behind them.",
+          "fontSize": "29.52px",
+          "minimumContrast": 12.692700743957994,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "15+ years turning complex challenges into clear, usable web experiences.",
+          "fontSize": "16px",
+          "minimumContrast": 7.520397005589758,
+          "required": 4.5,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "width": 320,
+      "surfaces": [
+        {
+          "text": "Senior Frontend Engineer · UI & Motion",
+          "fontSize": "14px",
+          "minimumContrast": 6.819318143437061,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "text": "Ivan",
+          "fontSize": "51.2px",
+          "minimumContrast": 7.9942914727733125,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "Siachoque",
+          "fontSize": "51.2px",
+          "minimumContrast": 6.819318143437061,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "I build thoughtful interfaces and the systems behind them.",
+          "fontSize": "22px",
+          "minimumContrast": 7.9942914727733125,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "text": "15+ years turning complex challenges into clear, usable web experiences.",
+          "fontSize": "16px",
+          "minimumContrast": 5.025236331286887,
+          "required": 4.5,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "width": 390,
+      "surfaces": [
+        {
+          "text": "Senior Frontend Engineer · UI & Motion",
+          "fontSize": "14px",
+          "minimumContrast": 6.819318143437061,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "text": "Ivan",
+          "fontSize": "51.2px",
+          "minimumContrast": 7.9942914727733125,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "Siachoque",
+          "fontSize": "51.2px",
+          "minimumContrast": 6.819318143437061,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "I build thoughtful interfaces and the systems behind them.",
+          "fontSize": "22px",
+          "minimumContrast": 7.9942914727733125,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "text": "15+ years turning complex challenges into clear, usable web experiences.",
+          "fontSize": "16px",
+          "minimumContrast": 5.025236331286887,
+          "required": 4.5,
+          "passes": true
+        }
+      ]
+    },
+    {
+      "width": 844,
+      "surfaces": [
+        {
+          "text": "Senior Frontend Engineer · UI & Motion",
+          "fontSize": "14px",
+          "minimumContrast": 6.819318143437061,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "text": "Ivan",
+          "fontSize": "81.868px",
+          "minimumContrast": 7.9942914727733125,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "Siachoque",
+          "fontSize": "81.868px",
+          "minimumContrast": 6.819318143437061,
+          "required": 3,
+          "passes": true
+        },
+        {
+          "text": "I build thoughtful interfaces and the systems behind them.",
+          "fontSize": "22px",
+          "minimumContrast": 7.9942914727733125,
+          "required": 4.5,
+          "passes": true
+        },
+        {
+          "text": "15+ years turning complex challenges into clear, usable web experiences.",
+          "fontSize": "16px",
+          "minimumContrast": 5.025236331286887,
+          "required": 4.5,
+          "passes": true
+        }
+      ]
+    }
+  ]
+}

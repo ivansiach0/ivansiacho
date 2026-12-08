@@ -67,9 +67,10 @@ preferred execution order.
 Ticket 01 is complete on its recorded branch and baseline. The owner approved
 its generated layers and composite before runtime integration. The first chapter
 and bridge connection have been implemented, verified and reviewed, with no
-unresolved findings. Draft PR #8 is published but not merged:
+unresolved findings. PR #8 is merged into main (verified at c6fb253 before ticket 02):
 https://github.com/ivansiach0/ivansiacho/pull/8
 
-Other scene artwork and subsequent tickets have not been started. Ticket 02
-waits for ticket 01 integration before branching from the current main. See
-the ticket, artwork record, review, and verification report for evidence.
+Ticket 02 implements the Opening city/rooftop/figure composition and bridge
+connection on its recorded branch from c6fb253. Local verification is complete;
+review and draft PR publication are pending. Tickets 03 and 04 have not started.
+See each ticket, artwork record, and verification report for evidence.

@@ -62,12 +62,13 @@ export const intro = style({
 
 export const artwork = style({ position: 'absolute', inset: 0, zIndex: -1, overflow: 'hidden' });
 const plate = style({ position: 'absolute', inset: 0, backgroundSize: 'cover', backgroundPosition: 'center right' });
-export const city = style([plate, { backgroundImage: 'url(/images/city-background.webp)' }]);
+export const city = style([plate, { backgroundImage: 'url(/images/opening-distant.webp)' }]);
+export const rooftop = style([plate, { backgroundImage: 'url(/images/opening-rooftop.webp)' }]);
 export const figure = style([plate, { backgroundImage: 'url(/images/figure.webp)' }]);
 export const shade = style({
   position: 'absolute', inset: 0,
   background: 'linear-gradient(90deg, rgba(10,18,26,.98) 0%, rgba(10,18,26,.9) 30%, rgba(10,18,26,.55) 58%, rgba(10,18,26,.12) 100%), linear-gradient(0deg, rgba(10,18,26,.8), transparent 35%)',
-  '@media': { [mobile]: { background: 'linear-gradient(90deg, rgba(10,18,26,.94), rgba(10,18,26,.76))' } },
+  '@media': { 'screen and (max-width: 1100px)': { background: 'linear-gradient(90deg, rgba(10,18,26,.94), rgba(10,18,26,.76))' } },
 });
 export const veil = style({ position: 'absolute', inset: 0, background: ink, opacity: 0 });
 export const copy = style({ position: 'relative', width: '100%', minWidth: 0 });

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "public/images/opening-distant.webp",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "transparentPixels": 0,
+    "bytes": 226562
+  },
+  {
+    "path": "public/images/opening-rooftop.webp",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "transparentPixels": 1410160,
+    "bytes": 71634
+  }
+]
