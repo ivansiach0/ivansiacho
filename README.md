@@ -52,5 +52,5 @@ failure. Checks target rendered behavior rather than static-markup unit tests.
 Read `AGENTS.md` for the feature workflow, language rules, and documentation
 pointers. Feature specifications and verification are tracked under `.scratch/`.
 Section navigation is specified in `.scratch/section-navigation/spec.md`, with
-ticket 01 browser evidence and verification in the same feature directory.
+both tickets' browser evidence and verification in the same feature directory.
 No external deployment is configured.
