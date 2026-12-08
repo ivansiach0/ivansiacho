@@ -119,5 +119,6 @@ and static composite before runtime integration.
 - Updated the three production screenshots after the timing fix. Replaced an
   initial mobile screenshot affected by a browser viewport repaint race with
   a separately captured and visually verified 390 × 844 image.
-- Targeted Spec re-review and draft PR publication remain pending. Integration
-  and deployment are not part of this verification.
+- Targeted Spec re-review confirmed the P2 resolved. Standards follow-up also
+  returned zero findings. See [review-01.md](review-01.md). Draft PR publication
+  remains separate; integration and deployment are not part of verification.
