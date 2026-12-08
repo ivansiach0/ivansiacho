@@ -129,6 +129,13 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
       if (id === 'home') {
         window.scrollTo({ top: 0, behavior: 'instant' });
         timeline?.progress(0);
+        if (!trigger) {
+          const bounds = heading.getBoundingClientRect();
+          const visibleTop = root.dataset.contact === 'sticky' ? header.getBoundingClientRect().bottom : 0;
+          if (bounds.top < visibleTop || bounds.bottom > window.innerHeight) {
+            heading.scrollIntoView({ block: 'start', behavior: 'instant' });
+          }
+        }
       } else if (id === 'selected-experience' && trigger && timeline) {
         window.scrollTo({ top: trigger.end, behavior: 'instant' });
         timeline.progress(1);

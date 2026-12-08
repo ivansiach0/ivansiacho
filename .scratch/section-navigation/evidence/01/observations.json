@@ -789,5 +789,51 @@
     "open": false,
     "overflow": "",
     "scroll": 0
+  },
+  {
+    "label": "fixed-200-home-selection",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "1",
+    "focus": "opening-title",
+    "headerBottom": -238.609375,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 23.78125
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 1011
+  },
+  {
+    "label": "fixed-200-home-direct-reload",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "1",
+    "focus": "\n    \n    IVANSIACHOQUEMenuSkip animatio",
+    "headerBottom": -238.609375,
+    "heading": [],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 1011
+  },
+  {
+    "label": "fixed-200-home-history",
+    "url": "http://127.0.0.1:5175/#home",
+    "bridgeOpacity": "1",
+    "focus": "opening-title",
+    "headerBottom": -238.609375,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 23.78125
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 1011
   }
 ]

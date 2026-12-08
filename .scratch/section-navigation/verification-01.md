@@ -52,6 +52,15 @@ and labeled DOM observations collected during browser interaction.
 
 ## Contrast, diagnostic observations, and limits
 
+Spec review found Home could focus its heading below the viewport at 320px and
+200% text. Static Home now reveals the heading when it does not fit at scroll
+zero, preserving initial Opening content. Selection, direct/reloaded Home, and
+Back restoration were rechecked at 320 × 740/root 32px: heading top ~24px, name
+opacity 1, history/selection focus on the h1, initial load focus on body. The
+normal-flow header is above the viewport in this constrained layout. Added
+dedicated screenshots and labeled observations. The temporary root-font setting
+was persisted only by an ignored QA helper to verify reload, then removed.
+
 Menu text is #f3f4ed, accent #d5e9b9, on solid #0a121a; both exceed 4.5:1.
 Existing artwork text surfaces retain the preceding feature's contrast treatment.
 
