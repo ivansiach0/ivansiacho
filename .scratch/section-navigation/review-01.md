@@ -24,4 +24,6 @@ Browser rechecks confirmed visible heading at ~24px for selection, direct/reload
 Home, and history restoration, with initial-load focus preserved. Dedicated
 evidence is recorded in verification and screenshots.
 
-Findings: 1 (P2), corrected; independent recheck pending.
+Findings: 1 (P2), resolved in `6fe8ded`. The Spec reviewer independently confirmed
+the correction and found no additional regression. The Standards reviewer also
+checked the correction: no new findings. Unresolved: 0.

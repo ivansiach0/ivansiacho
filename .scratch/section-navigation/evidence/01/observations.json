@@ -835,5 +835,39 @@
     "open": false,
     "overflow": "",
     "scroll": 1011
+  },
+  {
+    "label": "final-build-bridge",
+    "url": "http://127.0.0.1:4175/#selected-experience",
+    "bridgeOpacity": "1",
+    "focus": "selected-experience",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "selected-experience",
+        "top": 354.7041015625
+      }
+    ],
+    "nameOpacity": "0",
+    "open": false,
+    "overflow": "",
+    "scroll": 1000
+  },
+  {
+    "label": "final-build-home",
+    "url": "http://127.0.0.1:4175/#home",
+    "bridgeOpacity": "0",
+    "focus": "opening-title",
+    "headerBottom": 97,
+    "heading": [
+      {
+        "id": "opening-title",
+        "top": 329.7890625
+      }
+    ],
+    "nameOpacity": "1",
+    "open": false,
+    "overflow": "",
+    "scroll": 0
   }
 ]
