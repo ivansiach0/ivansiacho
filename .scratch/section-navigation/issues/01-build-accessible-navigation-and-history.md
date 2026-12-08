@@ -9,7 +9,7 @@ the usable static navigation first, preserving the existing portfolio experience
 
 **Blocked by:** None (can start immediately).
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** `feat/section-navigation-01-accessible-history`
 
@@ -31,7 +31,7 @@ the usable static navigation first, preserving the existing portfolio experience
 - [x] Verify all destination/history paths, keyboard/modal behavior, background interaction exclusion, scroll restoration, responsive/static behavior, and existing-behavior regressions at the approved rendered-browser boundary; record evidence and environment/simulation limits.
 - [x] TypeScript and production build pass, with a smoke test of the served result.
 - [x] Complete Standards and Spec reviews against a recorded fixed-point baseline and resolve actionable findings for this ticket's subset.
-- [ ] Publish through its own branch and draft PR against current main; record its URL without automatic merge or deployment.
+- [x] Publish through its own branch and draft PR against current main; record its URL without automatic merge or deployment.
 
 ## Comments
 
@@ -49,4 +49,6 @@ and record the fixed point. Keep local acceptance and remote publication distinc
 
 Rendered evidence: [verification](../verification-01.md).
 Independent review: [report](../review-01.md), Standards 0; Spec 1 P2 resolved, 0 unresolved.
-Local acceptance is complete; remote publication is pending.
+Local acceptance and remote publication are complete. The PR is open as a draft; no merge was performed.
+
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/6
