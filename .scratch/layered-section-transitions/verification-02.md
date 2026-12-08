@@ -98,5 +98,6 @@ reconstructed details, not pixel-identical segmentation or actual client imagery
 
 ## Review and publication
 
-Standards/Spec review and draft PR publication are pending. No automatic merge
-or deployment is part of this ticket.
+Independent Standards and Spec reviews returned zero findings; see
+[review-02.md](review-02.md). Draft PR publication is tracked separately on the
+ticket. No automatic merge or deployment is part of this work.
