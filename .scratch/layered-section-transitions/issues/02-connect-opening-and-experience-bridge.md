@@ -8,13 +8,13 @@ pause, readable overview, and direct routes into the first Professional chapter.
 
 **Blocked by:** 01 — Layer CrowdComfort via VanHack (reviewed visual direction and first connection).
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** feat/layered-section-transitions-02-opening-bridge
 
 **Review baseline:** c6fb253dd7fe363bca3d4479b6027d654875f440 (merge of PR #8; recorded before implementation).
 
-**Pull request:** Not published.
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/9 (draft; not merged).
 
 ## Acceptance criteria
 
@@ -31,7 +31,7 @@ pause, readable overview, and direct routes into the first Professional chapter.
 - [x] Resizing, live motion-preference changes, and remounting leave no duplicate triggers/spacers, stale styles, hidden destinations, lost focus, or application errors.
 - [x] Individual layer failures and complete artwork failure retain readable content and usable controls without a loading gate.
 - [x] Record browser evidence and verification limits; TypeScript, production build, and served-build smoke checks pass. Confirm the first chapter's connection still works in both directions.
-- [ ] Record the ticket branch and fixed baseline before implementation, resolve Standards and Spec findings, and publish one draft PR with its URL recorded. Do not merge automatically.
+- [x] Record the ticket branch and fixed baseline before implementation, resolve Standards and Spec findings, and publish one draft PR with its URL recorded. Do not merge automatically.
 
 ## Comments
 
@@ -43,3 +43,8 @@ pause, readable overview, and direct routes into the first Professional chapter.
 
 - Local implementation and browser checks complete; see [verification](../verification-02.md).
   Independent code review and draft PR publication are pending.
+
+- Completion update: [review-02.md](../review-02.md) records zero Standards and
+  zero Spec findings. Published draft PR #9 and attached it to the chat.
+  Local acceptance is complete; remote integration remains pending. The two
+  temporary QA servers were stopped without using the user's port 5173.

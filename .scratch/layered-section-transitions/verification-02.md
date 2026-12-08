@@ -101,3 +101,7 @@ reconstructed details, not pixel-identical segmentation or actual client imagery
 Independent Standards and Spec reviews returned zero findings; see
 [review-02.md](review-02.md). Draft PR publication is tracked separately on the
 ticket. No automatic merge or deployment is part of this work.
+
+Publication update: [draft PR #9](https://github.com/ivansiach0/ivansiacho/pull/9)
+is published and attached to the chat. It remains unmerged. Both temporary QA
+servers were stopped; the user's development server on 5173 was not used.

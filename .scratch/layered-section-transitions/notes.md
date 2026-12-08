@@ -70,7 +70,11 @@ and bridge connection have been implemented, verified and reviewed, with no
 unresolved findings. PR #8 is merged into main (verified at c6fb253 before ticket 02):
 https://github.com/ivansiach0/ivansiacho/pull/8
 
-Ticket 02 implements the Opening city/rooftop/figure composition and bridge
-connection on its recorded branch from c6fb253. Local verification is complete;
-review and draft PR publication are pending. Tickets 03 and 04 have not started.
-See each ticket, artwork record, and verification report for evidence.
+Ticket 02 completes the Opening city/rooftop/figure composition and bridge
+connection on its recorded branch from c6fb253. Verification and both review
+axes passed with zero findings. Draft PR #9 is published but not merged:
+https://github.com/ivansiach0/ivansiacho/pull/9
+
+Tickets 03 and 04 have not started. Continue sequentially from the current
+integrated main, preserving the reviewed direction and earlier accepted work.
+See each ticket, artwork record, review, and verification report for evidence.
