@@ -20,7 +20,7 @@ export function Opening() {
           <span>IVAN<br />SIACHOQUE</span>
         </span>
         <nav className={styles.actions} aria-label="Contact and experience">
-          <SectionNavigation navigate={navigate} />
+          <SectionNavigation navigate={navigate} page={page} />
           <a className={styles.skipLink} href="#selected-experience" onClick={skipAnimation}>Skip animation</a>
           <a className={styles.primaryLink} href="mailto:ivanfernandosia@gmail.com">Get in touch</a>
           <a className={styles.secondaryLink} href="https://www.linkedin.com/in/ivan-siachoque-17491247/">LinkedIn</a>

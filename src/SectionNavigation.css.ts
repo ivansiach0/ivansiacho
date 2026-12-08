@@ -21,7 +21,11 @@ export const destination = style({
   display: 'block', width: 'fit-content', maxWidth: '100%', padding: '.25rem 0',
   color: '#f3f4ed', textDecoration: 'none', fontSize: 'clamp(2rem, 4.5vw, 4.5rem)',
   letterSpacing: '-.045em', lineHeight: 1.15, overflowWrap: 'anywhere',
-  selectors: { '&:hover': { color: '#d5e9b9' }, '&:focus-visible': { outline: '2px solid #d5e9b9', outlineOffset: '6px' } },
+  selectors: {
+    '&:hover': { color: '#d5e9b9' },
+    '&:focus-visible': { outline: '2px solid #d5e9b9', outlineOffset: '6px' },
+    '&[aria-current="location"]': { color: '#d5e9b9', textDecoration: 'underline', textDecorationThickness: '2px', textUnderlineOffset: '.18em' },
+  },
 });
 export const contacts = style({ display: 'flex', flexWrap: 'wrap', gap: '1rem 2rem', marginTop: 'clamp(2rem, 5vh, 4rem)', paddingTop: '1.5rem', borderTop: '1px solid #33424b' });
 globalStyle(`${contacts} a`, { display: 'inline-flex', alignItems: 'center', minHeight: '3rem', color: '#d5e9b9', fontSize: '1rem', lineHeight: 1.5, textUnderlineOffset: '5px' });
