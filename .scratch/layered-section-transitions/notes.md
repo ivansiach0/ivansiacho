@@ -77,9 +77,10 @@ https://github.com/ivansiach0/ivansiacho/pull/9
 
 Ticket 03 completes the layered CrowdComfort scene and chapter connection on
 its recorded branch from cb5c1d0. Verification and independent Standards/Spec
-reviews passed with zero findings. Draft PR #10 is published but not merged:
+reviews passed with zero findings. PR #10 is merged into main (verified at 0a94796 before ticket 04):
 https://github.com/ivansiach0/ivansiacho/pull/10
 
-Ticket 04 has not started and waits for ticket 03 integration before branching
-from the current main. See each ticket, artwork record, review and verification
-report for evidence.
+Ticket 04 implements the final Huge / Google Pay layered scene and opaque footer
+reading surface on its recorded branch from 0a94796. Local checks cover the
+complete integrated journey in both directions. Independent review and draft
+PR publication are pending. No new feature has been started.

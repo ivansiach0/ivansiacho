@@ -14,7 +14,7 @@ distinction between the two professional relationships and their readable text.
 
 **Review baseline:** cb5c1d0561b2dafa12d15db7c1fd3fc27cbf5ae4 (PR #9 merge).
 
-**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/10 (draft; not merged).
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/10 (merged into main).
 
 ## Acceptance criteria
 
@@ -47,3 +47,6 @@ distinction between the two professional relationships and their readable text.
   both Standards and Spec. Published draft PR #10 and attached it to the chat.
   Local acceptance is complete; remote integration remains pending. Temporary
   QA servers were stopped without using the user's development port 5173.
+
+- Integration update: verified merge 0a94796 and ticket 03's final commit on
+  remote main before beginning ticket 04. The agent did not merge the PR.

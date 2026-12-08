@@ -1,0 +1,2002 @@
+[
+  {
+    "height": 1000,
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 221.078125,
+            "x": 72
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 625.8046875,
+            "x": 72
+          },
+          {
+            "right": 351.8125,
+            "x": 72
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 285.7734375,
+            "x": 72
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 637.9609375,
+            "x": 72
+          },
+          {
+            "right": 644.4921875,
+            "x": 72
+          },
+          {
+            "right": 230.6171875,
+            "x": 72
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 559.8515625,
+            "x": 92
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 643.4375,
+            "x": 92
+          },
+          {
+            "right": 159.59375,
+            "x": 92
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 693.203125,
+            "x": 92
+          },
+          {
+            "right": 170.28125,
+            "x": 92
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 108.578125,
+            "x": 72
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 160.265625,
+            "x": 120.578125
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 222.8359375,
+            "x": 172.265625
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 377.3671875,
+            "x": 84
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 221.0625,
+            "x": 72
+          }
+        ],
+        "text": "Jan 2020 – Dec 2023"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 521.90625,
+            "x": 72
+          }
+        ],
+        "text": "CrowdComfort"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 274.828125,
+            "x": 72
+          }
+        ],
+        "text": "Software Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 691.25,
+            "x": 72
+          },
+          {
+            "right": 379.96875,
+            "x": 72
+          }
+        ],
+        "text": "Frontend engineering for a SaaS platform supporting building comfort, maintenance, and safety reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 637.8359375,
+            "x": 92
+          },
+          {
+            "right": 253.8671875,
+            "x": 92
+          }
+        ],
+        "text": "Developed and maintained a React and TypeScript frontend integrated with a Python/Flask backend."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 587.3671875,
+            "x": 92
+          }
+        ],
+        "text": "Led the migration of the Material UI styling layer across the codebase."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 665.65625,
+            "x": 92
+          }
+        ],
+        "text": "Used MobX to manage state across a component-based application architecture."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 108.578125,
+            "x": 72
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 186.71875,
+            "x": 120.578125
+          }
+        ],
+        "text": "TypeScript"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 224.3828125,
+            "x": 198.71875
+          }
+        ],
+        "text": "MUI"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 272.9609375,
+            "x": 236.3828125
+          }
+        ],
+        "text": "MobX"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 373.6640625,
+            "x": 284.9609375
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 377.3671875,
+            "x": 84
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 221.0625,
+            "x": 72
+          }
+        ],
+        "text": "Jan 2018 – Dec 2019"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 656.34375,
+            "x": 72
+          }
+        ],
+        "text": "Huge / Google Pay"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 224.40625,
+            "x": 72
+          }
+        ],
+        "text": "Web Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 663.0390625,
+            "x": 72
+          },
+          {
+            "right": 233.2265625,
+            "x": 72
+          }
+        ],
+        "text": "Building the multi-country Google Pay marketing website as a Web Engineer at Huge."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 639.8359375,
+            "x": 92
+          },
+          {
+            "right": 164.0546875,
+            "x": 92
+          }
+        ],
+        "text": "Built the website with Python, Flask, ES6, and Jinja templating on a static site generator."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 664.7734375,
+            "x": 92
+          },
+          {
+            "right": 158.71875,
+            "x": 92
+          }
+        ],
+        "text": "Developed reusable UI components configurable for country-specific content and branding."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 476.78125,
+            "x": 92
+          }
+        ],
+        "text": "Implemented styling with Sass and BEM methodology."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 167.7109375,
+            "x": 72
+          }
+        ],
+        "text": "JavaScript ES6"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 268.4140625,
+            "x": 179.7109375
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 309.2109375,
+            "x": 280.4140625
+          }
+        ],
+        "text": "Jinja"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 394.34375,
+            "x": 321.2109375
+          }
+        ],
+        "text": "Sass / BEM"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 377.3671875,
+            "x": 84
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 386.3984375,
+            "x": 72
+          }
+        ],
+        "text": "FRONTEND ENGINEERING. INTERFACE CRAFT."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 1368,
+            "x": 1052.5234375
+          }
+        ],
+        "text": "Original city illustration · Conceptual portrait, not a likeness."
+      }
+    ],
+    "width": 1440
+  },
+  {
+    "height": 740,
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 173.078125,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 278.578125,
+            "x": 24
+          },
+          {
+            "right": 241.125,
+            "x": 24
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 237.7734375,
+            "x": 24
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 290.8671875,
+            "x": 24
+          },
+          {
+            "right": 278.609375,
+            "x": 24
+          },
+          {
+            "right": 278.6328125,
+            "x": 24
+          },
+          {
+            "right": 267.3984375,
+            "x": 24
+          },
+          {
+            "right": 290.4453125,
+            "x": 24
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 273.4609375,
+            "x": 44
+          },
+          {
+            "right": 277.9453125,
+            "x": 44
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 237.8671875,
+            "x": 44
+          },
+          {
+            "right": 289.484375,
+            "x": 44
+          },
+          {
+            "right": 219.234375,
+            "x": 44
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 290.3515625,
+            "x": 44
+          },
+          {
+            "right": 216.5234375,
+            "x": 44
+          },
+          {
+            "right": 248.578125,
+            "x": 44
+          },
+          {
+            "right": 91.140625,
+            "x": 44
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 60.578125,
+            "x": 24
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 112.265625,
+            "x": 72.578125
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 174.8359375,
+            "x": 124.265625
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 253.109375,
+            "x": 36
+          },
+          {
+            "right": 108.375,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 173.0625,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2020 – Dec 2023"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 278.578125,
+            "x": 24
+          }
+        ],
+        "text": "CrowdComfort"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 226.828125,
+            "x": 24
+          }
+        ],
+        "text": "Software Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 259.71875,
+            "x": 24
+          },
+          {
+            "right": 249.6875,
+            "x": 24
+          },
+          {
+            "right": 170.7421875,
+            "x": 24
+          },
+          {
+            "right": 241.921875,
+            "x": 24
+          },
+          {
+            "right": 108.4921875,
+            "x": 24
+          }
+        ],
+        "text": "Frontend engineering for a SaaS platform supporting building comfort, maintenance, and safety reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 293.9453125,
+            "x": 44
+          },
+          {
+            "right": 289.203125,
+            "x": 44
+          },
+          {
+            "right": 252.109375,
+            "x": 44
+          }
+        ],
+        "text": "Developed and maintained a React and TypeScript frontend integrated with a Python/Flask backend."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 293.90625,
+            "x": 44
+          },
+          {
+            "right": 285.015625,
+            "x": 44
+          }
+        ],
+        "text": "Led the migration of the Material UI styling layer across the codebase."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 246.78125,
+            "x": 44
+          },
+          {
+            "right": 237,
+            "x": 44
+          },
+          {
+            "right": 212.984375,
+            "x": 44
+          }
+        ],
+        "text": "Used MobX to manage state across a component-based application architecture."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 60.578125,
+            "x": 24
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 138.71875,
+            "x": 72.578125
+          }
+        ],
+        "text": "TypeScript"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 176.3828125,
+            "x": 150.71875
+          }
+        ],
+        "text": "MUI"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 224.9609375,
+            "x": 188.3828125
+          }
+        ],
+        "text": "MobX"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 112.703125,
+            "x": 24
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 253.109375,
+            "x": 36
+          },
+          {
+            "right": 108.375,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 173.0625,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2018 – Dec 2019"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 276.2890625,
+            "x": 24
+          },
+          {
+            "right": 92.5625,
+            "x": 24
+          }
+        ],
+        "text": "Huge / Google Pay"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 176.40625,
+            "x": 24
+          }
+        ],
+        "text": "Web Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 248.5546875,
+            "x": 24
+          },
+          {
+            "right": 295.25,
+            "x": 24
+          },
+          {
+            "right": 274.8984375,
+            "x": 24
+          }
+        ],
+        "text": "Building the multi-country Google Pay marketing website as a Web Engineer at Huge."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 252.109375,
+            "x": 44
+          },
+          {
+            "right": 294.8046875,
+            "x": 44
+          },
+          {
+            "right": 200.53125,
+            "x": 44
+          }
+        ],
+        "text": "Built the website with Python, Flask, ES6, and Jinja templating on a static site generator."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 206.765625,
+            "x": 44
+          },
+          {
+            "right": 245.8984375,
+            "x": 44
+          },
+          {
+            "right": 243.21875,
+            "x": 44
+          },
+          {
+            "right": 110.71875,
+            "x": 44
+          }
+        ],
+        "text": "Developed reusable UI components configurable for country-specific content and branding."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 290.34375,
+            "x": 44
+          },
+          {
+            "right": 177.9921875,
+            "x": 44
+          }
+        ],
+        "text": "Implemented styling with Sass and BEM methodology."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 119.7109375,
+            "x": 24
+          }
+        ],
+        "text": "JavaScript ES6"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 220.4140625,
+            "x": 131.7109375
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 261.2109375,
+            "x": 232.4140625
+          }
+        ],
+        "text": "Jinja"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 97.1328125,
+            "x": 24
+          }
+        ],
+        "text": "Sass / BEM"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 253.109375,
+            "x": 36
+          },
+          {
+            "right": 108.375,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 285.5,
+            "x": 24
+          },
+          {
+            "right": 72.484375,
+            "x": 24
+          }
+        ],
+        "text": "FRONTEND ENGINEERING. INTERFACE CRAFT."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 289.453125,
+            "x": 24
+          },
+          {
+            "right": 70.6875,
+            "x": 24
+          }
+        ],
+        "text": "Original city illustration · Conceptual portrait, not a likeness."
+      }
+    ],
+    "width": 320
+  },
+  {
+    "height": 844,
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 173.078125,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 337.3671875,
+            "x": 24
+          },
+          {
+            "right": 182.3359375,
+            "x": 24
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 237.7734375,
+            "x": 24
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 290.8671875,
+            "x": 24
+          },
+          {
+            "right": 317.5390625,
+            "x": 24
+          },
+          {
+            "right": 354.1875,
+            "x": 24
+          },
+          {
+            "right": 334.140625,
+            "x": 24
+          },
+          {
+            "right": 109.2265625,
+            "x": 24
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 304.6015625,
+            "x": 44
+          },
+          {
+            "right": 246.8046875,
+            "x": 44
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 360.6171875,
+            "x": 44
+          },
+          {
+            "right": 346.4140625,
+            "x": 44
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 358.8359375,
+            "x": 44
+          },
+          {
+            "right": 357.0625,
+            "x": 44
+          },
+          {
+            "right": 91.140625,
+            "x": 44
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 60.578125,
+            "x": 24
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 112.265625,
+            "x": 72.578125
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 174.8359375,
+            "x": 124.265625
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 329.3671875,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 173.0625,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2020 – Dec 2023"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 278.578125,
+            "x": 24
+          }
+        ],
+        "text": "CrowdComfort"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 226.828125,
+            "x": 24
+          }
+        ],
+        "text": "Software Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 314.1953125,
+            "x": 24
+          },
+          {
+            "right": 347.5,
+            "x": 24
+          },
+          {
+            "right": 331.96875,
+            "x": 24
+          }
+        ],
+        "text": "Frontend engineering for a SaaS platform supporting building comfort, maintenance, and safety reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 325.0859375,
+            "x": 44
+          },
+          {
+            "right": 304.59375,
+            "x": 44
+          },
+          {
+            "right": 205.8671875,
+            "x": 44
+          }
+        ],
+        "text": "Developed and maintained a React and TypeScript frontend integrated with a Python/Flask backend."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 343.703125,
+            "x": 44
+          },
+          {
+            "right": 235.21875,
+            "x": 44
+          }
+        ],
+        "text": "Led the migration of the Material UI styling layer across the codebase."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 311.6953125,
+            "x": 44
+          },
+          {
+            "right": 345.515625,
+            "x": 44
+          }
+        ],
+        "text": "Used MobX to manage state across a component-based application architecture."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 60.578125,
+            "x": 24
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 138.71875,
+            "x": 72.578125
+          }
+        ],
+        "text": "TypeScript"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 176.3828125,
+            "x": 150.71875
+          }
+        ],
+        "text": "MUI"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 224.9609375,
+            "x": 188.3828125
+          }
+        ],
+        "text": "MobX"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 325.6640625,
+            "x": 236.9609375
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 329.3671875,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 173.0625,
+            "x": 24
+          }
+        ],
+        "text": "Jan 2018 – Dec 2019"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 354.6484375,
+            "x": 24
+          }
+        ],
+        "text": "Huge / Google Pay"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 176.40625,
+            "x": 24
+          }
+        ],
+        "text": "Web Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 358.625,
+            "x": 24
+          },
+          {
+            "right": 360.4765625,
+            "x": 24
+          },
+          {
+            "right": 99.609375,
+            "x": 24
+          }
+        ],
+        "text": "Building the multi-country Google Pay marketing website as a Web Engineer at Huge."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 338.359375,
+            "x": 44
+          },
+          {
+            "right": 293.03125,
+            "x": 44
+          },
+          {
+            "right": 116.0546875,
+            "x": 44
+          }
+        ],
+        "text": "Built the website with Python, Flask, ES6, and Jinja templating on a static site generator."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 298.375,
+            "x": 44
+          },
+          {
+            "right": 357.953125,
+            "x": 44
+          },
+          {
+            "right": 110.71875,
+            "x": 44
+          }
+        ],
+        "text": "Developed reusable UI components configurable for country-specific content and branding."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 329.4609375,
+            "x": 44
+          },
+          {
+            "right": 138.875,
+            "x": 44
+          }
+        ],
+        "text": "Implemented styling with Sass and BEM methodology."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 119.7109375,
+            "x": 24
+          }
+        ],
+        "text": "JavaScript ES6"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 220.4140625,
+            "x": 131.7109375
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 261.2109375,
+            "x": 232.4140625
+          }
+        ],
+        "text": "Jinja"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 346.34375,
+            "x": 273.2109375
+          }
+        ],
+        "text": "Sass / BEM"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 329.3671875,
+            "x": 36
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 338.3984375,
+            "x": 24
+          }
+        ],
+        "text": "FRONTEND ENGINEERING. INTERFACE CRAFT."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 339.4765625,
+            "x": 24
+          }
+        ],
+        "text": "Original city illustration · Conceptual portrait, not a likeness."
+      }
+    ],
+    "width": 390
+  },
+  {
+    "height": 390,
+    "surfaces": [
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 191.2734375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Jan 2024 – Sep 2026"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 366.78125,
+            "x": 42.1953125
+          },
+          {
+            "right": 206.1953125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "CrowdComfort via VanHack"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 255.96875,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Software Developer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 608.15625,
+            "x": 42.1953125
+          },
+          {
+            "right": 614.6875,
+            "x": 42.1953125
+          },
+          {
+            "right": 200.8125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Building tools that help people navigate building information and operational data, as part of a full-time CrowdComfort assignment through VanHack."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 530.046875,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Built an interactive tool to render and navigate building floor plans."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 613.6328125,
+            "x": 62.1953125
+          },
+          {
+            "right": 129.7890625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Developed custom AG Grid components and configurations for route data and reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 663.3984375,
+            "x": 62.1953125
+          },
+          {
+            "right": 140.4765625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Led the migration from React 16 to React 18 and from class components to functions and hooks."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 78.7734375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 130.4609375,
+            "x": 90.7734375
+          }
+        ],
+        "text": "Hooks"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 193.03125,
+            "x": 142.4609375
+          }
+        ],
+        "text": "AG Grid"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 347.5625,
+            "x": 54.1953125
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 191.2578125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Jan 2020 – Dec 2023"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 305.8828125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "CrowdComfort"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 245.0234375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Software Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 661.4453125,
+            "x": 42.1953125
+          },
+          {
+            "right": 350.1640625,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Frontend engineering for a SaaS platform supporting building comfort, maintenance, and safety reporting."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 608.03125,
+            "x": 62.1953125
+          },
+          {
+            "right": 224.0625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Developed and maintained a React and TypeScript frontend integrated with a Python/Flask backend."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 557.5625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Led the migration of the Material UI styling layer across the codebase."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 635.8515625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Used MobX to manage state across a component-based application architecture."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 78.7734375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "React"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 156.9140625,
+            "x": 90.7734375
+          }
+        ],
+        "text": "TypeScript"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 194.578125,
+            "x": 168.9140625
+          }
+        ],
+        "text": "MUI"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 243.15625,
+            "x": 206.578125
+          }
+        ],
+        "text": "MobX"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 343.859375,
+            "x": 255.15625
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 347.5625,
+            "x": 54.1953125
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 191.2578125,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Jan 2018 – Dec 2019"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 384.6796875,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Huge / Google Pay"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 194.6015625,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Web Engineer"
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 633.234375,
+            "x": 42.1953125
+          },
+          {
+            "right": 203.421875,
+            "x": 42.1953125
+          }
+        ],
+        "text": "Building the multi-country Google Pay marketing website as a Web Engineer at Huge."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 610.03125,
+            "x": 62.1953125
+          },
+          {
+            "right": 134.25,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Built the website with Python, Flask, ES6, and Jinja templating on a static site generator."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 634.96875,
+            "x": 62.1953125
+          },
+          {
+            "right": 128.9140625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Developed reusable UI components configurable for country-specific content and branding."
+      },
+      {
+        "color": "rgb(243, 244, 237)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 446.9765625,
+            "x": 62.1953125
+          }
+        ],
+        "text": "Implemented styling with Sass and BEM methodology."
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 137.90625,
+            "x": 42.1953125
+          }
+        ],
+        "text": "JavaScript ES6"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 238.609375,
+            "x": 149.90625
+          }
+        ],
+        "text": "Python / Flask"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 279.40625,
+            "x": 250.609375
+          }
+        ],
+        "text": "Jinja"
+      },
+      {
+        "color": "rgb(213, 233, 185)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 364.5390625,
+            "x": 291.40625
+          }
+        ],
+        "text": "Sass / BEM"
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": false,
+        "rects": [
+          {
+            "right": 347.5625,
+            "x": 54.1953125
+          }
+        ],
+        "text": "Conceptual artwork · Not a product screenshot."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 356.59375,
+            "x": 42.1953125
+          }
+        ],
+        "text": "FRONTEND ENGINEERING. INTERFACE CRAFT."
+      },
+      {
+        "color": "rgb(186, 197, 202)",
+        "footer": true,
+        "rects": [
+          {
+            "right": 801.8046875,
+            "x": 486.328125
+          }
+        ],
+        "text": "Original city illustration · Conceptual portrait, not a likeness."
+      }
+    ],
+    "width": 844
+  }
+]
