@@ -107,5 +107,6 @@ consistent with the approved rendered-browser behavior boundary.
 
 ## Review and publication
 
-Independent Standards/Spec review and draft PR publication are pending. No
-automatic merge or deployment is part of this work.
+Independent Standards and Spec reviews completed with zero findings; see
+[review-04.md](review-04.md). Draft PR publication is tracked separately on the
+ticket. No automatic merge or deployment is part of this work.
