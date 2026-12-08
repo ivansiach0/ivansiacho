@@ -1,0 +1,32 @@
+[
+  {
+    "path": "public/images/building-operations-distant.webp",
+    "sourceWidth": 1671,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "transparentPixels": 0,
+    "bytes": 193488
+  },
+  {
+    "path": "public/images/building-operations-architecture.webp",
+    "sourceWidth": 1671,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "transparentPixels": 816413,
+    "bytes": 243074
+  },
+  {
+    "path": "public/images/building-operations-foreground.webp",
+    "sourceWidth": 1671,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "transparentPixels": 1368801,
+    "bytes": 100794
+  }
+]
