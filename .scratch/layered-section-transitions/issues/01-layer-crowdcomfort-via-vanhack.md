@@ -10,13 +10,13 @@ review of the three layers and their composite before extending the treatment.
 
 **Blocked by:** None (can start immediately).
 
-**Status:** in-review
+**Status:** done
 
 **Branch:** feat/layered-section-transitions-01-crowdcomfort-via-vanhack
 
 **Review baseline:** 0074f23ba10f02efb1134b6f73af1b4139ba98ef
 
-**Pull request:** Not published.
+**Pull request:** https://github.com/ivansiach0/ivansiacho/pull/8 (draft; not merged).
 
 ## Acceptance criteria
 
@@ -33,7 +33,7 @@ review of the three layers and their composite before extending the treatment.
 - [x] Failure of each new layer individually and all artwork together leaves readable content and usable navigation; there is no image-preloading gate.
 - [x] Scoped teardown and repeated resizing/remounting leave no duplicate animation artifacts, stale styles, or application errors. Unmodified chapters remain usable.
 - [x] Document English generation prompts/provenance and browser evidence at the approved behavior boundary, including contrast checks and verification limits. TypeScript, production build, and served-build smoke checks pass.
-- [ ] Record a branch from the current integrated main and a fixed review baseline before implementation. Resolve Standards and Spec findings, publish one draft PR, and record its URL without merging automatically.
+- [x] Record a branch from the current integrated main and a fixed review baseline before implementation. Resolve Standards and Spec findings, publish one draft PR, and record its URL without merging automatically.
 
 ## Comments
 
@@ -56,3 +56,8 @@ review of the three layers and their composite before extending the treatment.
 - Runtime implementation and approved browser checks are complete; see
   [verification-01.md](../verification-01.md). Standards/Spec review and draft
   PR publication remain pending.
+
+- Completion update: [review-01.md](../review-01.md) records zero Standards
+  findings and one Spec P2 resolved and independently rechecked. Published
+  draft PR #8 and attached it to this chat. The ticket is locally complete;
+  remote integration remains pending. Other tickets have not been started.

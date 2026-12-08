@@ -64,8 +64,12 @@ The intended implementation order is 01, 02, 03, 04, one ticket at a time from
 the current integrated main. Technical blockers are kept distinct from this
 preferred execution order.
 
-Ticket 01 is in progress on its recorded branch and baseline. The owner approved
+Ticket 01 is complete on its recorded branch and baseline. The owner approved
 its generated layers and composite before runtime integration. The first chapter
-and bridge connection have been implemented and verified; code review and draft
-PR publication remain pending. Other scene artwork and subsequent tickets have
-not been started. See the ticket, artwork record, and verification report.
+and bridge connection have been implemented, verified and reviewed, with no
+unresolved findings. Draft PR #8 is published but not merged:
+https://github.com/ivansiach0/ivansiacho/pull/8
+
+Other scene artwork and subsequent tickets have not been started. Ticket 02
+waits for ticket 01 integration before branching from the current main. See
+the ticket, artwork record, review, and verification report for evidence.

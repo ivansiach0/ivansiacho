@@ -122,3 +122,6 @@ and static composite before runtime integration.
 - Targeted Spec re-review confirmed the P2 resolved. Standards follow-up also
   returned zero findings. See [review-01.md](review-01.md). Draft PR publication
   remains separate; integration and deployment are not part of verification.
+- Publication update: [draft PR #8](https://github.com/ivansiach0/ivansiacho/pull/8)
+  is published and attached to the chat. It remains unmerged. Both temporary QA
+  servers were stopped; the user's development port was not used.
