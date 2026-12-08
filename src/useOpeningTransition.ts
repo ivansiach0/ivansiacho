@@ -64,6 +64,17 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
       signature = nextSignature;
       const previousProgress = trigger?.progress ?? 0;
       const wasInRange = trigger && window.scrollY >= trigger.start && window.scrollY <= trigger.end;
+      // Keep an already visible chapter in place when upstream pin space changes.
+      const readingChapter = Array.from(root.querySelectorAll<HTMLElement>('main > section')).find(section => {
+        const bounds = section.getBoundingClientRect();
+        return bounds.top < height && bounds.bottom > headerHeight;
+      });
+      const readingTop = readingChapter?.getBoundingClientRect().top;
+      const restoreReadingPosition = () => {
+        if (!readingChapter || readingTop === undefined || wasInRange) return;
+        window.scrollBy({ top: readingChapter.getBoundingClientRect().top - readingTop, behavior: 'instant' });
+        ScrollTrigger.update();
+      };
       const focusedElement = document.activeElement;
       const focusWasVisible = focusedElement instanceof HTMLElement && root.contains(focusedElement)
         && (!bridge.contains(focusedElement) || Number(getComputedStyle(bridge).opacity) > 0.5);
@@ -82,6 +93,7 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
       const introFits = intro.scrollHeight <= availableHeight + 2;
       const bridgeFits = bridge.scrollHeight <= availableHeight + 2;
       if (reducedMotion.matches || !stickyContact || availableHeight < 320 || !introFits || !bridgeFits) {
+        restoreReadingPosition();
         restoreFocus();
         return;
       }
@@ -106,6 +118,8 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
           .to('[data-opening-copy]', { opacity: 0, y: -12, duration: 0.25 }, 0.1)
           .to('[data-opening-name]', { opacity: 0, y: -16, duration: 0.3 }, 0.25)
           .to('[data-opening-veil]', { opacity: 1, duration: 0.45 }, 0.4)
+          // Release the opaque Opening plate once the bridge is established.
+          .to(intro, { opacity: 0, duration: 0.1 }, 0.9)
           .set(bridge, { pointerEvents: 'auto' }, 0.7)
           .to(bridge, { opacity: 1, y: 0, duration: 0.3 }, 0.7);
         trigger = timeline.scrollTrigger;
@@ -115,6 +129,7 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
         window.scrollTo({ top: trigger.start + previousProgress * (trigger.end - trigger.start), behavior: 'instant' });
       }
       ScrollTrigger.update();
+      restoreReadingPosition();
       restoreFocus();
     };
 

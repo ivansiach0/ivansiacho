@@ -1,0 +1,21 @@
+{
+  "method": "Conservative white-artwork bound using the least horizontal shade opacity across each rendered text range. Treat all text as normal-size AA (4.5:1). Ignore extra darkening from vertical shade, scene veil, fades, and solid disclosure backing, which can only improve the bound. Includes bridge and first chapter; does not certify other visual states or assistive technology.",
+  "results": [
+    {
+      "width": 1440,
+      "minimumContrast": 4.8794985707539364
+    },
+    {
+      "width": 320,
+      "minimumContrast": 7.755787604535698
+    },
+    {
+      "width": 390,
+      "minimumContrast": 7.755787604535698
+    },
+    {
+      "width": 844,
+      "minimumContrast": 7.755787604535698
+    }
+  ]
+}

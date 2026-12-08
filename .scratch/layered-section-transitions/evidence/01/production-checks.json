@@ -1,0 +1,108 @@
+[
+  {
+    "check": "rapid-reversal",
+    "opacity": "1",
+    "overflow": false,
+    "pins": 1,
+    "qaControls": false,
+    "scroll": 2041,
+    "transforms": [
+      "matrix(1.0418, 0, 0, 1.0418, 0, -0.37023)",
+      "matrix(1.064, 0, 0, 1.064, 4.53888, 3.95965)",
+      "matrix(1.0984, 0, 0, 1.0984, -0.5904, 3.58943)"
+    ]
+  },
+  {
+    "check": "menu-overlap",
+    "current": "Selected experience",
+    "modal": true
+  },
+  {
+    "check": "resize",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headingTop": 132.453125,
+    "height": 390,
+    "mode": "static",
+    "overflow": false,
+    "pins": 0,
+    "width": 844
+  },
+  {
+    "check": "resize",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headingTop": 216.3984375,
+    "height": 740,
+    "mode": "enhanced",
+    "overflow": false,
+    "pins": 1,
+    "width": 320
+  },
+  {
+    "check": "resize",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headingTop": 185.9921875,
+    "height": 1000,
+    "mode": "enhanced",
+    "overflow": false,
+    "pins": 1,
+    "width": 1440
+  },
+  {
+    "check": "resize",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headingTop": 216.3984375,
+    "height": 844,
+    "mode": "enhanced",
+    "overflow": false,
+    "pins": 1,
+    "width": 390
+  },
+  {
+    "check": "resize",
+    "focus": "crowdcomfort-via-vanhack-title",
+    "headingTop": 185.9921875,
+    "height": 1000,
+    "mode": "enhanced",
+    "overflow": false,
+    "pins": 1,
+    "width": 1440
+  },
+  {
+    "check": "reload",
+    "opacity": "1",
+    "overflow": false,
+    "pins": 1,
+    "scroll": 2055
+  },
+  {
+    "check": "reload",
+    "opacity": "1",
+    "overflow": false,
+    "pins": 1,
+    "scroll": 2055
+  },
+  {
+    "check": "production-logs",
+    "logs": []
+  },
+  {
+    "check": "contacts-and-source",
+    "contacts": [
+      {
+        "href": "#selected-experience",
+        "text": "Skip animation"
+      },
+      {
+        "href": "mailto:ivanfernandosia@gmail.com",
+        "text": "Get in touch"
+      },
+      {
+        "href": "https://www.linkedin.com/in/ivan-siachoque-17491247/",
+        "text": "LinkedIn"
+      }
+    ],
+    "scripts": [
+      "/assets/index-7uK3A4G_.js"
+    ]
+  }
+]

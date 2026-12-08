@@ -1,0 +1,38 @@
+[
+  {
+    "asset": "public/images/building-plans-distant.webp",
+    "sourceWidth": 1671,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": false,
+    "bytes": 233074,
+    "transparentPixels": 0,
+    "opaquePixels": 1573352,
+    "partialAlphaPixels": 0
+  },
+  {
+    "asset": "public/images/building-plans-architecture.webp",
+    "sourceWidth": 1671,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "bytes": 128666,
+    "transparentPixels": 1173512,
+    "opaquePixels": 77,
+    "partialAlphaPixels": 399763
+  },
+  {
+    "asset": "public/images/building-plans-foreground.webp",
+    "sourceWidth": 1672,
+    "sourceHeight": 941,
+    "width": 1672,
+    "height": 941,
+    "hasAlpha": true,
+    "bytes": 192130,
+    "transparentPixels": 1038313,
+    "opaquePixels": 624,
+    "partialAlphaPixels": 534415
+  }
+]
