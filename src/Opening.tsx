@@ -63,11 +63,11 @@ export function Opening() {
             'Led the migration from React 16 to React 18 and from class components to functions and hooks.',
           ]}
           technologies={['React', 'Hooks', 'AG Grid']}
-          artwork="/images/building-plans.webp"
+          artwork={`${import.meta.env.BASE_URL}images/building-plans.webp`}
           layers={{
-            distant: '/images/building-plans-distant.webp',
-            architecture: '/images/building-plans-architecture.webp',
-            foreground: '/images/building-plans-foreground.webp',
+            distant: `${import.meta.env.BASE_URL}images/building-plans-distant.webp`,
+            architecture: `${import.meta.env.BASE_URL}images/building-plans-architecture.webp`,
+            foreground: `${import.meta.env.BASE_URL}images/building-plans-foreground.webp`,
           }}
         />
         <ProfessionalChapter
@@ -82,11 +82,11 @@ export function Opening() {
             'Used MobX to manage state across a component-based application architecture.',
           ]}
           technologies={['React', 'TypeScript', 'MUI', 'MobX', 'Python / Flask']}
-          artwork="/images/building-operations.webp"
+          artwork={`${import.meta.env.BASE_URL}images/building-operations.webp`}
           layers={{
-            distant: '/images/building-operations-distant.webp',
-            architecture: '/images/building-operations-architecture.webp',
-            foreground: '/images/building-operations-foreground.webp',
+            distant: `${import.meta.env.BASE_URL}images/building-operations-distant.webp`,
+            architecture: `${import.meta.env.BASE_URL}images/building-operations-architecture.webp`,
+            foreground: `${import.meta.env.BASE_URL}images/building-operations-foreground.webp`,
           }}
         />
         <ProfessionalChapter
@@ -101,11 +101,11 @@ export function Opening() {
             'Implemented styling with Sass and BEM methodology.',
           ]}
           technologies={['JavaScript ES6', 'Python / Flask', 'Jinja', 'Sass / BEM']}
-          artwork="/images/international-city.webp"
+          artwork={`${import.meta.env.BASE_URL}images/international-city.webp`}
           layers={{
-            distant: '/images/international-city-distant.webp',
-            architecture: '/images/international-city-architecture.webp',
-            foreground: '/images/international-city-foreground.webp',
+            distant: `${import.meta.env.BASE_URL}images/international-city-distant.webp`,
+            architecture: `${import.meta.env.BASE_URL}images/international-city-architecture.webp`,
+            foreground: `${import.meta.env.BASE_URL}images/international-city-foreground.webp`,
           }}
         />
       </main>

@@ -1,0 +1,116 @@
+[
+  {
+    "path": "/ivansiacho/",
+    "status": 200,
+    "type": "text/html",
+    "bytes": 736
+  },
+  {
+    "path": "/ivansiacho/assets/index-DHpZi2PI.css",
+    "status": 200,
+    "type": "text/css",
+    "bytes": 8824
+  },
+  {
+    "path": "/ivansiacho/assets/index-DnKq4Xy7.js",
+    "status": 200,
+    "type": "text/javascript",
+    "bytes": 358288
+  },
+  {
+    "path": "/ivansiacho/favicon.svg",
+    "status": 200,
+    "type": "image/svg+xml",
+    "bytes": 202
+  },
+  {
+    "path": "/ivansiacho/images/building-operations-architecture.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 243074
+  },
+  {
+    "path": "/ivansiacho/images/building-operations-distant.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 193488
+  },
+  {
+    "path": "/ivansiacho/images/building-operations-foreground.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 100794
+  },
+  {
+    "path": "/ivansiacho/images/building-operations.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 322110
+  },
+  {
+    "path": "/ivansiacho/images/building-plans-architecture.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 128666
+  },
+  {
+    "path": "/ivansiacho/images/building-plans-distant.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 233074
+  },
+  {
+    "path": "/ivansiacho/images/building-plans-foreground.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 192130
+  },
+  {
+    "path": "/ivansiacho/images/building-plans.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 259674
+  },
+  {
+    "path": "/ivansiacho/images/figure.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 34988
+  },
+  {
+    "path": "/ivansiacho/images/international-city-architecture.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 211626
+  },
+  {
+    "path": "/ivansiacho/images/international-city-distant.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 271044
+  },
+  {
+    "path": "/ivansiacho/images/international-city-foreground.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 195536
+  },
+  {
+    "path": "/ivansiacho/images/international-city.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 319742
+  },
+  {
+    "path": "/ivansiacho/images/opening-distant.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 226562
+  },
+  {
+    "path": "/ivansiacho/images/opening-rooftop.webp",
+    "status": 200,
+    "type": "image/webp",
+    "bytes": 71634
+  }
+]
