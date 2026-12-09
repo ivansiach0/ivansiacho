@@ -53,4 +53,21 @@ Read `AGENTS.md` for the feature workflow, language rules, and documentation
 pointers. Feature specifications and verification are tracked under `.scratch/`.
 Section navigation is specified in `.scratch/section-navigation/spec.md`, with
 both tickets' browser evidence and verification in the same feature directory.
-No external deployment is configured.
+
+## GitHub Pages
+
+The production base path is `/ivansiacho/`. After building, preview the site at
+`http://127.0.0.1:4173/ivansiacho/` (or the port printed by Vite).
+The development URL also includes this base path.
+
+In the repository's **Settings → Pages → Build and deployment**, select
+**GitHub Actions** as the source. Merge the deployment PR into `main` to trigger
+`.github/workflows/deploy.yml`, or run the workflow manually from `main`.
+The workflow installs locked dependencies, checks types, builds, and publishes
+only `dist/`. The expected public URL is https://ivansiach0.github.io/ivansiacho/.
+
+This configuration does not activate Pages in repository settings or publish
+from a feature branch. Check the deployment result in Actions after merging.
+If the repository name or hosting path changes, update Vite's `base` before
+building again. React artwork paths use `import.meta.env.BASE_URL`; Vite rewrites
+CSS and HTML asset references during the build.
