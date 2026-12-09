@@ -1,6 +1,6 @@
 # 05 — Stabilize decorative transitions in Chrome on Retina displays
 
-**Status:** in-progress
+**Status:** in-review
 **Blocked by:** 04 — Huge / Google Pay scene (done, merged)
 **Specification:** [Layered section transitions](../spec.md)
 **Branch:** fix/layered-section-transitions-05-chrome-compositing
