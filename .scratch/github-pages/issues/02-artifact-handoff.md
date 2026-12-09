@@ -1,6 +1,6 @@
 # 02 — Separate artifact upload from Pages deployment
 
-**Status:** in-progress
+**Status:** in-review
 **Blocked by:** 01 — Publish the portfolio through GitHub Pages (done, merged PR #12)
 **Specification:** [GitHub Pages](../spec.md)
 **Branch:** fix/github-pages-02-artifact-handoff
@@ -13,10 +13,10 @@ no `github-pages` artifact. The run API lists an unexpired artifact with that na
 artifact visibility race described in actions/deploy-pages#451.
 
 ## Acceptance criteria
-- [ ] Build/upload complete in a separate job before deployment starts.
-- [ ] Upload and deployment explicitly agree on `github-pages`.
-- [ ] Preserve main-only triggers, locked dependencies, dist-only upload and environment.
-- [ ] Restrict Pages write and OIDC permissions to the deployment job.
+- [x] Build/upload complete in a separate job before deployment starts.
+- [x] Upload and deployment explicitly agree on `github-pages`.
+- [x] Preserve main-only triggers, locked dependencies, dist-only upload and environment.
+- [x] Restrict Pages write and OIDC permissions to the deployment job.
 - [ ] Validate configuration and review both axes; publish a separate draft PR.
 
 ## Verification boundary
