@@ -101,6 +101,8 @@ export function useOpeningTransition(page: RefObject<HTMLDivElement | null>) {
       root.dataset.motion = 'enhanced';
       const mobile = width <= 700;
       context = gsap.context(() => {
+        // Keep decorative planes in 2D throughout forward and reverse scrubbing.
+        gsap.set('[data-opening-city], [data-opening-rooftop], [data-opening-figure]', { force3D: false });
         timeline = gsap.timeline({
           defaults: { ease: 'none' },
           scrollTrigger: {
