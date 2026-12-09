@@ -33,6 +33,8 @@ export function useChapterBackground(chapter: RefObject<HTMLElement | null>) {
         root.dataset.chapterMotion = 'layered';
         root.style.setProperty('--chapter-scene-top', `${headerHeight < window.innerHeight * 0.4 ? headerHeight : 0}px`);
         context = gsap.context(() => {
+          // Keep scrubbed planes in 2D to avoid Retina Chrome repaint cuts.
+          gsap.set('[data-depth]', { force3D: false });
           // Only the decoration spans the viewport; chapter text stays in flow.
           gsap.timeline({
             defaults: { ease: 'none' },
@@ -53,6 +55,7 @@ export function useChapterBackground(chapter: RefObject<HTMLElement | null>) {
         return;
       }
       context = gsap.context(() => {
+        gsap.set(background, { force3D: false });
         gsap.timeline({
           defaults: { ease: 'none' },
           scrollTrigger: { trigger: root, start: 'top bottom', end: 'bottom top', scrub: true, invalidateOnRefresh: true, refreshPriority: -1 },
