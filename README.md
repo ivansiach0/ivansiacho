@@ -63,8 +63,9 @@ The development URL also includes this base path.
 In the repository's **Settings → Pages → Build and deployment**, select
 **GitHub Actions** as the source. Merge the deployment PR into `main` to trigger
 `.github/workflows/deploy.yml`, or run the workflow manually from `main`.
-The workflow installs locked dependencies, checks types, builds, and publishes
-only `dist/`. The expected public URL is https://ivansiach0.github.io/ivansiacho/.
+The build job installs locked dependencies, checks types, and uploads only
+`dist/` as `github-pages`. A separate deployment job waits for that job to finish
+before publishing the artifact. The expected public URL is https://ivansiach0.github.io/ivansiacho/.
 
 This configuration does not activate Pages in repository settings or publish
 from a feature branch. Check the deployment result in Actions after merging.
